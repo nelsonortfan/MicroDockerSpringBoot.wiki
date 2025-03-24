@@ -15,3 +15,19 @@ De igual manera revisamos la tabla Customer:
 Si volvemos a enviar la misma petición, tendremos como respuesta la excepción esperada:
 
 ![TestCreatePostmanDuplicate](https://github.com/user-attachments/assets/98c7fc94-90c1-453a-892e-873a98c97af5)
+
+### PRUEBAS CURL DESDE CMD
+
+Para poder hacer las pruebas desde CMD en Windows con el comando curl, usamos la siguiente expresión:
+
+curl -X POST http://localhost:8080/api/create ^
+     -H "Content-Type: application/json" ^
+     -d "{\"name\": \"Madan Reddy\", \"email\": \"tutorial@eazybytes.com\", \"mobileNumber\": \"4355437687\" }"
+
+donde ^ se usa para agregar mas código en cambios de linea y mantenerlo organizado:
+
+![Test Post Curl cmd parte 1](https://github.com/user-attachments/assets/acca90df-7717-4e1e-b636-42bf2aac7045)
+
+Veremos que el resultado es similar al obtenido a Postman (en este caso se reinicio la App para no tener exception de cuenta ya existente):
+
+![Test Post Curl cmd parte 2](https://github.com/user-attachments/assets/02938060-04bd-45d4-bc6c-4de6988b0243)
