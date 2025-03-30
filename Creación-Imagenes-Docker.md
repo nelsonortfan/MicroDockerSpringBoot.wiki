@@ -16,3 +16,33 @@ Comando:
 `docker build . -t Nelork/accounts:s4`
 
 ![Docker_normal_1](https://github.com/user-attachments/assets/def1178a-197d-4001-815a-5c0f5182b21e)
+
+Es importante mencionar que Docker Desktop debe estar ejecutandose para que este comando funcione. Una vez termine, veremos en este software que la imagen fue creada:
+
+![Docker_normal_2](https://github.com/user-attachments/assets/23ef65aa-6047-4557-b67a-c3a909e04f2f)
+
+Con el comando docker images podemos ver las imágenes existentes y con el comando docker ps los contenedores que se estan ejecutando. Un contenedor es una instancia de una imagen:
+
+![Docker_normal_3](https://github.com/user-attachments/assets/ea6e843e-b22e-4abe-8ed2-f37ca96d1308)
+
+Para ejecutar un contenedor ejecutamos el comando:
+
+`docker run -d -p 8081:8080 Nelork/accounts:s4`
+
+donde
+
+**-d** se usa para que no muestre la ejecución en tiempo real desde la ventana de comandos y en su lugar nos devuelva el id de la imagen.
+**-p** se usa para hacer el Port Mapping. Dado que una imagen Docker trabaja aislada de la red, necesitamos exponer un puerto para que se pueda tener acceso a la aplicacion, en este caso elegimos el puerto 8081. El puerto 8080 es el interno y es donde funciona nuestra App de Spring Boot.
+
+
+![Docker_normal_4](https://github.com/user-attachments/assets/abe3b6f2-ea0d-4c44-94bf-357a947e3732)
+
+Lo anterior también nos sirve para crear múltiples contenedores de la misma imagen en diferente puerto expuesto:
+
+![Docker_normal_5](https://github.com/user-attachments/assets/6e857a3a-baed-4bff-b557-6f2bb8ae790a)
+
+Veremos en Docker que se ejecutan múltiples contenedores:
+
+![Docker_normal_7](https://github.com/user-attachments/assets/1b8ac655-d4d1-461c-952a-bb0ac2a4a2b7)
+
+
