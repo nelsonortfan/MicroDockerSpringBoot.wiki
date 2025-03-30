@@ -32,8 +32,7 @@ Para ejecutar un contenedor ejecutamos el comando:
 donde
 
 **-d** se usa para que no muestre la ejecución en tiempo real desde la ventana de comandos y en su lugar nos devuelva el id de la imagen.
-**-p** se usa para hacer el Port Mapping. Dado que una imagen Docker trabaja aislada de la red, necesitamos exponer un puerto para que se pueda tener acceso a la aplicacion, en este caso elegimos el puerto 8081. El puerto 8080 es el interno y es donde funciona nuestra App de Spring Boot.
-
+**-p** se usa para hacer el Port Mapping. Dado que una imagen Docker trabaja aislada de la red, necesitamos exponer un puerto para que se pueda tener acceso a la aplicación, en este caso elegimos el puerto 8081. El puerto 8080 es el interno y es donde funciona nuestra App de Spring Boot.
 
 ![Docker_normal_4](https://github.com/user-attachments/assets/abe3b6f2-ea0d-4c44-94bf-357a947e3732)
 
@@ -44,5 +43,17 @@ Lo anterior también nos sirve para crear múltiples contenedores de la misma im
 Veremos en Docker que se ejecutan múltiples contenedores:
 
 ![Docker_normal_7](https://github.com/user-attachments/assets/1b8ac655-d4d1-461c-952a-bb0ac2a4a2b7)
+
+Podemos hacer una prueba desde Postman para ver que funcione nuestra App desde el contenedor:
+
+![Docker_normal_6](https://github.com/user-attachments/assets/ab1324fd-05d9-4ec3-a2d1-8e4fcbcd9cae)
+
+Detenemos nuestros contenedores desde Docker Desktop:
+
+![Docker_normal_8](https://github.com/user-attachments/assets/d71697b0-10d2-44f2-b18c-ee57cd5393cb)
+
+Si quieremos ver todos los contenedores, incluso si no estan ejecutandose, podemos usar `docker ps -a`:
+
+![Docker_normal_9](https://github.com/user-attachments/assets/7498f38e-3051-4566-94ff-3dac7f1de69a)
 
 
