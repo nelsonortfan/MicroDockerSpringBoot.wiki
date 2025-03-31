@@ -17,11 +17,11 @@ Comando:
 
 ![Docker_normal_1](https://github.com/user-attachments/assets/def1178a-197d-4001-815a-5c0f5182b21e)
 
-Es importante mencionar que Docker Desktop debe estar ejecutandose para que este comando funcione. Una vez termine, veremos en este software que la imagen fue creada:
+Es importante mencionar que Docker Desktop debe estar ejecutándose para que este comando funcione. Una vez termine, veremos en este software que la imagen fue creada:
 
 ![Docker_normal_2](https://github.com/user-attachments/assets/23ef65aa-6047-4557-b67a-c3a909e04f2f)
 
-Con el comando docker images podemos ver las imágenes existentes y con el comando docker ps los contenedores que se estan ejecutando. Un contenedor es una instancia de una imagen:
+Con el comando docker images podemos ver las imágenes existentes y con el comando docker ps los contenedores que se están ejecutando. Un contenedor es una instancia de una imagen:
 
 ![Docker_normal_3](https://github.com/user-attachments/assets/ea6e843e-b22e-4abe-8ed2-f37ca96d1308)
 
@@ -52,7 +52,7 @@ Detenemos nuestros contenedores desde Docker Desktop:
 
 ![Docker_normal_8](https://github.com/user-attachments/assets/d71697b0-10d2-44f2-b18c-ee57cd5393cb)
 
-Si quieremos ver todos los contenedores, incluso si no estan ejecutandose, podemos usar `docker ps -a`:
+Si queremos ver todos los contenedores, incluso si no están ejecutándose, podemos usar `docker ps -a`:
 
 ![Docker_normal_9](https://github.com/user-attachments/assets/7498f38e-3051-4566-94ff-3dac7f1de69a)
 
@@ -68,7 +68,7 @@ y se procederá a hacer la construcción:
 
 ![Docker_build1](https://github.com/user-attachments/assets/329e96bd-c6cf-4254-a8be-addf264132ed)
 
-Veremos que en Docker se construirá la imagen pero tambien tendra las imagenes de los buildpacks como soporte:
+Veremos que en Docker se construirá la imagen pero también tendrá las imágenes de los buildpacks como soporte:
 
 ![Docker_build2](https://github.com/user-attachments/assets/f490f10a-1072-410d-9880-390fd31dd66f)
 
