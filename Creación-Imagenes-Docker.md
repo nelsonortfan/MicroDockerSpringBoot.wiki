@@ -58,4 +58,30 @@ Si quieremos ver todos los contenedores, incluso si no estan ejecutandose, podem
 
 **2. Creación de Imágenes Docker usando DockerBuild**
 
-En esta opción, trabajaremos directamente con la ayuda de Maven. Se basa en el uso de **buildpacks** incluidos en el **plugin**de Spring Boot en Maven. Lo que tenemos que hacer es modificar el archivo **pom.xml** agregando la etiqueta `<packaging>` indicando que nuestro artefacto a generar es un **jar** y posteriormente en el plugin de Spring Boot en la etiqueta `<configuration>` agregamos la etiqueta `<image>` y dentro de ella `<name>` que indicara el nombre de la imagen. Algo a tener en cuenta es que ese nombre que le daremos debe cumplir ciertos patrones como por ejemplo que no debe ir en mayúsculas o caracteres extraños
+En esta opción, trabajaremos directamente con la ayuda de Maven. Se basa en el uso de **buildpacks** incluidos en el **plugin**de Spring Boot en Maven. Lo que tenemos que hacer es modificar el archivo **pom.xml** agregando la etiqueta `<packaging>` indicando que nuestro artefacto a generar es un **jar** y posteriormente en el plugin de Spring Boot en la etiqueta `<configuration>` agregamos la etiqueta `<image>` y dentro de ella `<name>` que indicara el nombre de la imagen. Algo a tener en cuenta es que ese nombre que le daremos debe cumplir ciertos patrones como por ejemplo que no debe ir en mayúsculas o caracteres extraños. En el nombre podemos usar como variable el nombre del artifact que creamos con Maven:
+
+Una vez hecho este cambio, ejecutamos el comando:
+
+`mvn spring-boot:build-image` 
+
+y se procederá a hacer la construcción:
+
+![Docker_build1](https://github.com/user-attachments/assets/329e96bd-c6cf-4254-a8be-addf264132ed)
+
+Veremos que en Docker se construirá la imagen pero tambien tendra las imagenes de los buildpacks como soporte:
+
+![Docker_build2](https://github.com/user-attachments/assets/f490f10a-1072-410d-9880-390fd31dd66f)
+
+Podemos usar los comandos del punto anterior para ver las imágenes y proceder a crear nuestro contenedor con la imagen que nos interesa:
+
+![Docker_build3](https://github.com/user-attachments/assets/2521c78e-aa9d-4857-abf4-df75a431477c)
+
+Veremos en Docker que nuestro contenedor se ejecuta:
+
+![Docker_build5](https://github.com/user-attachments/assets/9c4d2879-a045-4dc2-bb92-6c61551eefa5)
+
+De nuevo hacemos una prueba desde Postman y todo funciona como se espera:
+
+![Docker_build4](https://github.com/user-attachments/assets/4d8e512d-fcc3-4586-b775-d837011af229)
+
+
