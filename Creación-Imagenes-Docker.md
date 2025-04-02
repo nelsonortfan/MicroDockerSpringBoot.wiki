@@ -84,4 +84,36 @@ De nuevo hacemos una prueba desde Postman y todo funciona como se espera:
 
 ![Docker_build4](https://github.com/user-attachments/assets/4d8e512d-fcc3-4586-b775-d837011af229)
 
+**3. Uso de Google JIB**
 
+Con esta opción, Google brinda un plugin de Maven para crear una imagen de Java, la cual no requiere tener instalado localmente Docker en nuestro PC, ya que la imagen se puede crear directamente sobre un repositorio. En nuestro caso lo dejaremos en el Docker local por simplicidad.
+
+Lo primero a realizar en esta opción es configurar en el archivo **pom.xml** el tema `<packaging> `con el valor **jar** para nuestra aplicación de Spring Boot. Luego en la opcion de `<build>` y dentro de los `<plugins>` agregamos el siguiente plugin que contiene la información de   donde se incluye el nombre de la imagen que le vamos a dar:
+
+![dockerjib1](https://github.com/user-attachments/assets/40d77a1a-5af2-48ba-98eb-6a3f8988954a)
+
+En caso de que no se reconozca, se debe sincronizar Maven para que descargue el plugin.
+
+Una vez detectado el plugin, ejecutamos el siguiente comando de Maven para construir la imagen:
+
+mvn compile jib:dockerBuild
+
+y veremos que se construye la imagen:
+
+![dockerjib2](https://github.com/user-attachments/assets/61411356-bfe5-4760-8b73-854ab71298b6)
+
+Veremos que finaliza exitosamente:
+
+![dockerjib3](https://github.com/user-attachments/assets/cc408295-2563-4c2d-a681-95912b42c35b)
+
+Veremos que en Docker Desktop se crea la imagen:
+
+![dockerjib4](https://github.com/user-attachments/assets/c14b8cf9-eb1c-4154-b939-13209e16cb5e)
+
+Creamos el contenedor y lo vemos ejecutandose en Docker Desktop:
+
+![dockerjib5](https://github.com/user-attachments/assets/660cd428-402e-4d63-8f0a-83353304dfea)
+
+Y finalmente hacemos pruebas con Postman donde vemos que funciona correctamente:
+
+![dockerjib6](https://github.com/user-attachments/assets/9019dd28-175c-476a-981a-d8252d836fa4)
