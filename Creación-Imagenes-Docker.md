@@ -117,3 +117,27 @@ Creamos el contenedor y lo vemos ejecutandose en Docker Desktop:
 Y finalmente hacemos pruebas con Postman donde vemos que funciona correctamente:
 
 ![dockerjib6](https://github.com/user-attachments/assets/9019dd28-175c-476a-981a-d8252d836fa4)
+
+# Despliegue de Imágenes en DockerHub
+
+Para desplegar las imagenes locales en DockerHub ejecutamos el siguiente comando:
+
+`docker image push docker.io/nelork/accounts:s4`
+
+![dockerHub2](https://github.com/user-attachments/assets/142cce7f-b98b-4f30-81d0-10feac176ab8)
+
+En el Docker Desktop, veremos que en la pestaña de Hub Repositories se tiene la imagen que ya se subio:
+
+![dockerHub3](https://github.com/user-attachments/assets/01e0fd03-80b7-4a3e-aebd-f35ad37f4af9)
+
+Si visitamos Docker Hub, vemos que la imagen se ha subido:
+
+![dockerHub4](https://github.com/user-attachments/assets/b117dbec-daf4-4505-b7d0-28cad6f930bb)
+
+Ahora localmente podremos eliminar nuestra imagen y si la queremos volver a descargar del DockerHub, ejecutamos el siguiente comando:
+
+`docker pull nelork/accounts:s4`
+
+![dockerHub5](https://github.com/user-attachments/assets/d666585b-0232-429c-a767-ca5865a3350f)
+
+Y de esa manera tendremos la imagen localmente para trabajar.
