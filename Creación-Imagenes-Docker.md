@@ -3,11 +3,11 @@
 
 En este documento, veremos las diferentes maneras de crear una imagen Docker.
 
-- [Creación de Imágenes usando Dockerfile](#1.-Creación-de-Imágenes-usando-Dockerfile)
-- [test](#pre-requisitos-para-cada-microservicio)
+- [Creación de Imágenes usando Dockerfile](#Creación-de-Imágenes-usando-Dockerfile)
 - [Creación de Imágenes Docker usando DockerBuild](#Creación-de-Imágenes-Docker-usando-DockerBuild)
+- [Uso de Google JIB](#Uso-de-Google-JI)
 
-### 1. Creación de Imágenes usando Dockerfile
+## Creación de Imágenes usando Dockerfile
 
 Para esta configuración, crearemos un archivo llamado _**Dockerfile**_ en la carpeta accounts el cual no deberá tener ninguna extensión.
 
@@ -62,8 +62,6 @@ Si queremos ver todos los contenedores, incluso si no están ejecutándose, pode
 
 ## Creación de Imágenes Docker usando DockerBuild
 
-## Pre-requisitos para cada microservicio
-
 En esta opción, trabajaremos directamente con la ayuda de Maven. Se basa en el uso de **buildpacks** incluidos en el **plugin**de Spring Boot en Maven. Lo que tenemos que hacer es modificar el archivo **pom.xml** agregando la etiqueta `<packaging>` indicando que nuestro artefacto a generar es un **jar** y posteriormente en el plugin de Spring Boot en la etiqueta `<configuration>` agregamos la etiqueta `<image>` y dentro de ella `<name>` que indicara el nombre de la imagen. Algo a tener en cuenta es que ese nombre que le daremos debe cumplir ciertos patrones como por ejemplo que no debe ir en mayúsculas o caracteres extraños. En el nombre podemos usar como variable el nombre del artifact que creamos con Maven:
 
 Una vez hecho este cambio, ejecutamos el comando:
@@ -90,7 +88,7 @@ De nuevo hacemos una prueba desde Postman y todo funciona como se espera:
 
 ![Docker_build4](https://github.com/user-attachments/assets/4d8e512d-fcc3-4586-b775-d837011af229)
 
-**3. Uso de Google JIB**
+## Uso de Google JIB
 
 Con esta opción, Google brinda un plugin de Maven para crear una imagen de Java, la cual no requiere tener instalado localmente Docker en nuestro PC, ya que la imagen se puede crear directamente sobre un repositorio. En nuestro caso lo dejaremos en el Docker local por simplicidad.
 
