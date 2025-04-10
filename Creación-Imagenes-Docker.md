@@ -7,6 +7,7 @@ En este documento, veremos las diferentes maneras de crear una imagen Docker.
 - [Creación de Imágenes Docker usando DockerBuild](#Creación-de-Imágenes-Docker-usando-DockerBuild)
 - [Uso de Google JIB](#Uso-de-Google-JIB)
 - [Despliegue de Imágenes en DockerHub](#Despliegue-de-Imágenes-en-DockerHub)
+- [Uso Docker Compose](#Uso-Docker-Compose)
 
 ## Creación de Imágenes usando Dockerfile
 
@@ -146,3 +147,11 @@ Ahora localmente podremos eliminar nuestra imagen y si la queremos volver a desc
 ![dockerHub5](https://github.com/user-attachments/assets/d666585b-0232-429c-a767-ca5865a3350f)
 
 Y de esa manera tendremos la imagen localmente para trabajar.
+
+## Uso Docker Compose
+
+Se puede repetir el mismo proceso con los otros microservicios y localmente tendremos las 3 imágenes de nuestro sistema:
+
+![docker-compose0](https://github.com/user-attachments/assets/81e840da-4fcb-4a21-bf33-438ebee38694)
+
+
