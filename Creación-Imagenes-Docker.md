@@ -6,6 +6,7 @@ En este documento, veremos las diferentes maneras de crear una imagen Docker.
 - [Creación de Imágenes usando Dockerfile](#Creación-de-Imágenes-usando-Dockerfile)
 - [Creación de Imágenes Docker usando DockerBuild](#Creación-de-Imágenes-Docker-usando-DockerBuild)
 - [Uso de Google JIB](#Uso-de-Google-JIB)
+- [Despliegue de Imágenes en DockerHub](#Despliegue-de-Imágenes-en-DockerHub)
 
 ## Creación de Imágenes usando Dockerfile
 
@@ -122,7 +123,7 @@ Y finalmente hacemos pruebas con Postman donde vemos que funciona correctamente:
 
 ![dockerjib6](https://github.com/user-attachments/assets/9019dd28-175c-476a-981a-d8252d836fa4)
 
-# Despliegue de Imágenes en DockerHub
+## Despliegue de Imágenes en DockerHub
 
 Para desplegar las imagenes locales en DockerHub ejecutamos el siguiente comando:
 
