@@ -5,7 +5,7 @@ En este documento, veremos las diferentes maneras de crear una imagen Docker.
 
 - [Creación de Imágenes usando Dockerfile](#Creación-de-Imágenes-usando-Dockerfile)
 - [Creación de Imágenes Docker usando DockerBuild](#Creación-de-Imágenes-Docker-usando-DockerBuild)
-- [Uso de Google JIB](#Uso-de-Google-JI)
+- [Uso de Google JIB](#Uso-de-Google-JIB)
 
 ## Creación de Imágenes usando Dockerfile
 
