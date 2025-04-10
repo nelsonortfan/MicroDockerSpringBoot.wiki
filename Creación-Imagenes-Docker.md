@@ -154,4 +154,45 @@ Se puede repetir el mismo proceso con los otros microservicios y localmente tend
 
 ![docker-compose0](https://github.com/user-attachments/assets/81e840da-4fcb-4a21-bf33-438ebee38694)
 
+Procedemos entonces a crear el archivo **docker-compose.yml** en el cual ingresaremos los 3 servicios con su descripción e indicando que se tomara la imagen de manera local (Docker Desktop instalado en el PC). Crearemos también una red (Network eazybytes) para que los microservicios puedan comunicarse entre si y adicional le daremos nombres a los contenedores para que no genere nombres aleatorios:
 
+
+![docker-compose1](https://github.com/user-attachments/assets/116545e1-4366-434e-b704-6640cf550e2d)
+![docker-compose2](https://github.com/user-attachments/assets/04381590-085e-4c32-9379-0e09686e871e)
+![docker-compose3](https://github.com/user-attachments/assets/0486a2f5-22d1-4474-acf5-4a8d6dbc0f53)
+
+Posteriormente ejecutamos el siguiente comando para subir las 3 imágenes con ayuda del Docker Compose:
+
+`docker compose up -d`
+
+donde el termino **-d** evita que nos salga información en la consola:
+
+![docker-compose4](https://github.com/user-attachments/assets/41c4210b-7169-4a1e-be2a-316fea2f72c6)
+
+Veremos que automáticamente se crean los contenedores:
+
+![docker-compose5](https://github.com/user-attachments/assets/eb0699b2-edad-4813-ab88-4ca43af2fc27)
+
+En Docker Desktop podemos instalar plugins y extensiones, en este caso instalaremos una para ver los logs:
+
+![docker-compose6](https://github.com/user-attachments/assets/e23ef61c-b631-454e-8dd5-292b9af215d8)
+
+Con ella podremos ver los logs de los contenedores ejecutándose y podemos filtrarlo por el que queramos:
+
+![docker-compose7](https://github.com/user-attachments/assets/8212201e-63f9-44c6-9ac9-6f416d30e596)
+
+Por medio del siguiente comando podemos detener los 3 contenedores al mismo tiempo:
+
+`docker compose stop`
+
+![docker-compose8](https://github.com/user-attachments/assets/daa7b8aa-7574-4a8d-8d55-b034b05d892e)
+
+Veremos que los contenedores se apagan:
+ 
+![docker-compose9](https://github.com/user-attachments/assets/893c5897-ab7a-4111-bdc1-b4bba4dfe52c)
+
+En caso de que no los queramos apagar sino eliminar, usamos el siguiente comando:
+
+`docker compose down`
+
+![docker-compose10](https://github.com/user-attachments/assets/b8f2d925-4333-4a02-8af2-d876e8f604a6)
