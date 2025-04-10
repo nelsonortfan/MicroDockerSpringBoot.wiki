@@ -3,7 +3,8 @@
 
 En este documento, veremos las diferentes maneras de crear una imagen Docker.
 
-- [Carpeta src](#1.-Creación-de-Imágenes-usando-Dockerfile)
+- [Creación de Imágenes usando Dockerfile](#1.-Creación-de-Imágenes-usando-Dockerfile)
+- [Creación de Imágenes Docker usando DockerBuild](#2.-Creación-de-Imágenes-Docker-usando-DockerBuild)
 
 ### 1. Creación de Imágenes usando Dockerfile
 
@@ -58,7 +59,7 @@ Si queremos ver todos los contenedores, incluso si no están ejecutándose, pode
 
 ![Docker_normal_9](https://github.com/user-attachments/assets/7498f38e-3051-4566-94ff-3dac7f1de69a)
 
-**2. Creación de Imágenes Docker usando DockerBuild**
+### 2. Creación de Imágenes Docker usando DockerBuild
 
 En esta opción, trabajaremos directamente con la ayuda de Maven. Se basa en el uso de **buildpacks** incluidos en el **plugin**de Spring Boot en Maven. Lo que tenemos que hacer es modificar el archivo **pom.xml** agregando la etiqueta `<packaging>` indicando que nuestro artefacto a generar es un **jar** y posteriormente en el plugin de Spring Boot en la etiqueta `<configuration>` agregamos la etiqueta `<image>` y dentro de ella `<name>` que indicara el nombre de la imagen. Algo a tener en cuenta es que ese nombre que le daremos debe cumplir ciertos patrones como por ejemplo que no debe ir en mayúsculas o caracteres extraños. En el nombre podemos usar como variable el nombre del artifact que creamos con Maven:
 
