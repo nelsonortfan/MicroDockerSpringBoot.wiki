@@ -4,7 +4,8 @@
 En este documento, veremos las diferentes maneras de crear una imagen Docker.
 
 - [Creación de Imágenes usando Dockerfile](#1.-Creación-de-Imágenes-usando-Dockerfile)
-- [Creación de Imágenes Docker usando DockerBuild](#pre-requisitos-para-cada-microservicio)
+- [test](#pre-requisitos-para-cada-microservicio)
+- [Creación de Imágenes Docker usando DockerBuild](#2.-Creación-de-Imágenes-Docker-usando-DockerBuild)
 
 ### 1. Creación de Imágenes usando Dockerfile
 
@@ -59,7 +60,7 @@ Si queremos ver todos los contenedores, incluso si no están ejecutándose, pode
 
 ![Docker_normal_9](https://github.com/user-attachments/assets/7498f38e-3051-4566-94ff-3dac7f1de69a)
 
-### 2. Creación de Imágenes Docker usando DockerBuild
+## 2. Creación de Imágenes Docker usando DockerBuild
 
 ## Pre-requisitos para cada microservicio
 
