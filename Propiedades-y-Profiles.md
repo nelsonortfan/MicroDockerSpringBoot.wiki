@@ -6,7 +6,7 @@ En este documento, veremos las diferentes maneras de acceder a propiedades exter
 - [Propiedades con @Value Anotación](#Propiedades-con-@Value-Anotación)
 - [Propiedades con Environment Interface](#Propiedades-con-Environment-Interface)
 - [Propiedades con @Configuration Properties](#Propiedades-con-Configuration-Properties)
-- [Profile](#Profiles)
+- [Profiles](#Profiles)
 
 ## Propiedades con @Value Anotación
 
@@ -93,5 +93,26 @@ Ejecutamos la aplicacion y veremos que el build.value toma un valor diferente al
 
 # Usando JVM
 
-Para esta opcion
+Para esta opción agregamos la opción de **VM options** y los parámetros que pasamos deben ser precedidos por la combinación **-D**, de esta manera pasamos lo siguiente:
 
+![VM options pforile](https://github.com/user-attachments/assets/0fca05e2-075f-4c23-a4c7-d109dc60a790)
+
+Arrancamos la aplicación de nuevo y vemos el valor del build.version y deberemos ver el valor actualizado:
+
+![build version VM](https://github.com/user-attachments/assets/2ab72025-6a0c-4cce-8cea-619e071bcfe1)
+
+# Environment Variables
+
+Con esta opción, convertimos las propiedades a Variables de Ambiente. Se pasan las letras a mayúsculas y donde hayan puntos se pasan underscores. Por ejemplo la propiedad build.version seria BUILD_VERSION:
+
+![environment variables parte 1](https://github.com/user-attachments/assets/e7cbda7c-9039-4cb4-9c98-36b5f8bb5d7d)
+
+![environment variables parte 2](https://github.com/user-attachments/assets/d174ef01-de74-4a81-9ac0-5bbb78012992)
+
+Al hacer la validación de la aplicación ejecutándose, veremos que el valor ha cambiado:
+
+![build version env variables](https://github.com/user-attachments/assets/08b63ecb-d262-47e8-81f2-aaa5181285fb)
+
+Ahora bien, si se tienen todas las opciones al mismo como se ve a continuación, se tomara por default la de CLI. Si no estuviera la del CLI se tomaría entonces la JVM Options. Finalmente la que menos tiene prioridad seria la de las Variables de Ambiente.
+
+![3 profiles al tiempo 3 tecnicas](https://github.com/user-attachments/assets/3b41df0e-7d02-43ce-8879-82b2a3beb4a4)
