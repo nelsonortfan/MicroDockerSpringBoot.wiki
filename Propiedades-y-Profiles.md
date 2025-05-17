@@ -25,3 +25,20 @@ Desde Postman se hace la validación y se ve el valor leído:
 ![Propiedad postman con value](https://github.com/user-attachments/assets/081f9ae8-6aed-4ce9-994d-788591df6c0d)
 
 ## Propiedades con Environment Interface
+
+Con esta aproximación, usamos la variable Environment de la libreria **org.springframework.core.env.Environment** para poder leer las variables del Sistema. Inyectamos una variable de este tipo:
+
+![Variable Enviroment](https://github.com/user-attachments/assets/fe1f7089-5cb9-44bb-bb53-890c4a196c94)
+
+Agregamos un método para retornar la variable. Podemos retornar otra variable como por ejemplo OS (la cual comentamos en el código por ahora):
+
+![metodo java version](https://github.com/user-attachments/assets/0707d412-6290-4dab-a746-ab06a7d754c7)
+
+Si vemos, en nuestro sistema no tenemos la variable JAVA_HOME, por eso usamos la de OS:
+
+![Variable de ambiente sistema OS](https://github.com/user-attachments/assets/52ae85ca-52eb-4bca-93ba-43cba6d73ff0)
+
+Usamos Postman para validar el valor de OS que efectivamente es **Windows NT**:
+
+![postman variable ambiente OS](https://github.com/user-attachments/assets/61fd9526-e031-42fe-9494-e9c718656507)
+
