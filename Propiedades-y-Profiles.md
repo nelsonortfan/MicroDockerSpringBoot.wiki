@@ -6,6 +6,7 @@ En este documento, veremos las diferentes maneras de acceder a propiedades exter
 - [Propiedades con @Value Anotación](#Propiedades-con-@Value-Anotación)
 - [Propiedades con Environment Interface](#Propiedades-con-Environment-Interface)
 - [Propiedades con @Configuration Properties](#Propiedades-con-Configuration-Properties)
+- [Profile](#Profiles)
 
 ## Propiedades con @Value Anotación
 
@@ -62,3 +63,35 @@ Creamos el método para ver los detalles:
 Finalmente, hacemos la solicitud desde Postman:
 
 ![Propiedad con ConfigurationProperties](https://github.com/user-attachments/assets/88bd4a55-8a6c-45e0-9857-43d096feb474)
+
+
+## Profiles
+
+Empezamos creando 2 archivos yml similares al que tenemos por **default**, con la diferencia que cada uno en su nombre tendrá el nombre del profile a usar:
+
+![Archivos_profiles](https://github.com/user-attachments/assets/3da90d12-1b5e-42c0-b2a3-2dbc85b4723f)
+
+Y en el archivo que teniamos inicial, agregamos los siguientes parámetros para hacer referencia a ellos y activar el Profile de QA con la opción **spring.profiles.active=qa** :
+
+![modificacion archivo yml para agregando profiles](https://github.com/user-attachments/assets/b80ef678-586d-44f6-8470-24b789707d62)
+
+Si arrancáramos la aplicación, veríamos los datos del archivo del Profile QA en Contact Details y en el build.version.
+
+Adicional a esto, podemos activar el Profile y modificar los parámetros#  externos por medio de las siguientes 3 formas:
+
+# Usando CLI
+
+Para esta opción, en las opciones de ejecución del programa, buscamos la pestaña de **Program Arguments** y colocamos el Profile a activar y el valor de la variable a modificar precedido del valor --:
+
+![CLI opciones](https://github.com/user-attachments/assets/becea87b-e25f-4c18-94a4-9d5d77827ff1)
+
+Ejecutamos la aplicacion y veremos que el build.value toma un valor diferente al igual que el Contact Details tiene el que posee el Profile prod:
+
+![version profile prd](https://github.com/user-attachments/assets/642ea771-df5d-408f-bf96-ddf90a4bcdf8)
+
+![contact_info-prd](https://github.com/user-attachments/assets/508b1396-817c-43d0-ab45-3e4107389a98)
+
+# Usando JVM
+
+Para esta opcion
+
