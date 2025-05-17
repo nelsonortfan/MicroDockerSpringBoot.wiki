@@ -5,7 +5,7 @@ En este documento, veremos las diferentes maneras de acceder a propiedades exter
 
 - [Propiedades con @Value Anotación](#Propiedades-con-@Value-Anotación)
 - [Propiedades con Environment Interface](#Propiedades-con-Environment-Interface)
-- [Propiedades con @Configuration Properties](#Propiedades-con-@Configuration-Properties)
+- [Propiedades con @Configuration Properties](#Propiedades-con-Configuration-Properties)
 
 ## Propiedades con @Value Anotación
 
@@ -43,7 +43,7 @@ Usamos Postman para validar el valor de OS que efectivamente es **Windows NT**:
 
 ![postman variable ambiente OS](https://github.com/user-attachments/assets/61fd9526-e031-42fe-9494-e9c718656507)
 
-## Propiedades con @Configuration Properties
+## Propiedades con Configuration Properties
 
 Sobre el archivo de application.yml agregamos las siguientes propiedades bajo el sufijo de accounts:
 
