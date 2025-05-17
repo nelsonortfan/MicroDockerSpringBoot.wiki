@@ -5,6 +5,7 @@ En este documento, veremos las diferentes maneras de acceder a propiedades exter
 
 - [Propiedades con @Value Anotación](#Propiedades-con-@Value-Anotación)
 - [Propiedades con Environment Interface](#Propiedades-con-Environment-Interface)
+- [Propiedades con @Configuration Properties](#Propiedades-con-@Configuration-Properties)
 
 ## Propiedades con @Value Anotación
 
@@ -42,3 +43,22 @@ Usamos Postman para validar el valor de OS que efectivamente es **Windows NT**:
 
 ![postman variable ambiente OS](https://github.com/user-attachments/assets/61fd9526-e031-42fe-9494-e9c718656507)
 
+## Propiedades con @Configuration Properties
+
+Sobre el archivo de application.yml agregamos las siguientes propiedades bajo el sufijo de accounts:
+
+![configuration properties en el yml](https://github.com/user-attachments/assets/536f1745-1451-46d4-826d-7de2d4eb4dd5)
+
+Luego, creamos sobre el paquete de DTO un Record con los campos necesarios para que hagan el match con los campos definidos en el archivo yml:
+
+![Record contactdetails](https://github.com/user-attachments/assets/f0d5cc07-9dcc-4f79-b5d4-9b1030b63bd4)
+
+Es importante también colocar sobre la clase principal la anotación @EnableConfigurationProperties(value={AccountsContactInfoDto.class})
+
+Creamos el método para ver los detalles:
+
+![Metodo contact details](https://github.com/user-attachments/assets/b9f0f571-714a-494b-a171-d489cc3ad18b)
+
+Finalmente, hacemos la solicitud desde Postman:
+
+![Propiedad con ConfigurationProperties](https://github.com/user-attachments/assets/88bd4a55-8a6c-45e0-9857-43d096feb474)
