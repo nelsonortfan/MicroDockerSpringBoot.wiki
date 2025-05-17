@@ -4,6 +4,7 @@
 En este documento, veremos las diferentes maneras de acceder a propiedades externas y hacer uso de los Profiles en una aplicación Spring Boot.
 
 - [Propiedades con @Value Anotación](#Propiedades-con-@Value-Anotación)
+- [Propiedades con Environment Interface](#Propiedades-con-Environment-Interface)
 
 ## Propiedades con @Value Anotación
 
@@ -22,3 +23,5 @@ En el código se modifica el constructor del Controller para que no tome la vari
 Desde Postman se hace la validación y se ve el valor leído:
 
 ![Propiedad postman con value](https://github.com/user-attachments/assets/081f9ae8-6aed-4ce9-994d-788591df6c0d)
+
+## Propiedades con Environment Interface
