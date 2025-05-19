@@ -3,6 +3,10 @@ Hola, en esta Wiki encontraras información relacionada a la aplicación, códig
 # Indice
 
 1. [Documentación General](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Documentaci%C3%B3n-General-del-Proyecto-de-Microservicios-Spring-Boot-con-Docker,-K8-y-GCP)
+2. [Arquitectura Accounts](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Arquitectura-Microservicio-Accounts)
 2. [Pruebas Postman](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Tests-Iniciales-Postman-creaci%C3%B3n-Account)
 2. [Imágenes Docker](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Creaci%C3%B3n-Imagenes-Docker)
 2. [Propiedades y Profiles](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Propiedades-y-Profiles)
+2. [Config Server](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Config-Server)
+
+
