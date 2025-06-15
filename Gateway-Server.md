@@ -61,5 +61,15 @@ Al final tendremos las siguientes imágenes:
 
 ![imagenes_iniciales_5](https://github.com/user-attachments/assets/dd7e4e4e-c0b6-464a-9a34-39b872ba7abb)
 
+Posteriormente las podemos enviar por medio de un Push a nuestro repositorio en Docker Hub:
+
+![imagenes_iniciales_6](https://github.com/user-attachments/assets/da7afa0e-1383-46c5-9f1f-179b656a9337)
+
+![imagenes_iniciales_7](https://github.com/user-attachments/assets/e937139f-d22b-4ec6-bec9-cb51074314fa)
+
+Y veremos en cada una de ellas la version o etiqueta correspondiente, en este caso es **S9**:
+
+![imagenes_iniciales_8](https://github.com/user-attachments/assets/c555150f-f26c-4f22-83e6-42a142cbf538)
+
 
 
