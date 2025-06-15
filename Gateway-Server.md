@@ -1,6 +1,8 @@
 - [Gateway Server](#Gateway-Server)
 - [Uso de Spring Cloud Gateway en proyectos](#Uso-de-Spring-Cloud-Gateway-en-proyectos)
 - [Arquitectura Gateway Server](#Arquitectura-Gateway-Server)
+- [Modificación de rutas](#Modificación-de-rutas)
+- [Contenerización de los servicios](#Contenerización-de-los-servicios)
 
 # Gateway Server
 
