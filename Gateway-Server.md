@@ -19,3 +19,16 @@ Para hacer uso de este servicio, se debe agregar la libreria **Gateway Spring Cl
 * Spring Boot Dev Tools (solo para ambientes no productivos)
 
 En el archivo **_application.yml_** del proyecto se configura la conexion con Eureka para usar los servicios descubiertos colocando el valor de **True** en la propiedad **spring.cloud.gateway.discovery.locator.enabled** al igual que las otras propiedades para conectarse a Eureka Server y Config Server. Esto esta en el Tag V.6.0 del repositorio.
+
+## Arquitectura Gateway Server
+
+La arquitectura de Gateway Server permite recibir las peticiones, validar si tienen los endpoints correctos, filtrarlos, agregarles en el request o en el response informacion en las cabeceras  o Headers lo que se interactua con el cliente:
+
+![imagen](https://github.com/user-attachments/assets/62dbcc46-f11e-4a13-9c37-8eb663143029)
+
+En el proyecto para poder arrancar los microservicios y el Gateway se deben iniciar los servicios en el siguiente orden:
+
+1.  Inicio del Config Server
+2.  Inicio del Eureka Server
+3.  Inicio de los microservicios
+4.  Inicio de Gateway Server
