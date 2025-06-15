@@ -32,3 +32,34 @@ En el proyecto para poder arrancar los microservicios y el Gateway se deben inic
 2.  Inicio del Eureka Server
 3.  Inicio de los microservicios
 4.  Inicio de Gateway Server
+
+## Modificación de rutas
+
+Cuando iniciamos el Gateway Server si miramos en el actuator veremos un link para ver como maneja las rutas y las redirige a un Load Balancer (LB) con los nombres de los servicios registrados en Eureka Server:
+
+![imagen_1_rutas](https://github.com/user-attachments/assets/86595dd2-ec27-4caf-84ae-eccdc25f8cd7)
+
+Sin embargo, podemos modificar la url con la que puede vernos el cliente, para ello modificamos la clase Main y agregamos el siguiente Bean para que se manejen las rutas y se redireccionen de acuerdo a las rutas correspondientes:
+
+![imagen](https://github.com/user-attachments/assets/4d13a247-c26b-4c62-be70-cf8baf9fc4e1)
+
+También podemos deshabilitar el descubrimiento hecho por Eureka y como resultado las rutas finales desde el actuator queda así:
+
+![imagen_2_rutas](https://github.com/user-attachments/assets/9f171057-f0f8-49b0-9958-18eea26bbc7e)
+
+### Contenerización de los servicios
+
+Vemos las imágenes iniciales que tenemos en nuestro Docker local:
+
+![imagenes_iniciales_3](https://github.com/user-attachments/assets/840035e7-f578-4a38-b939-71d3126b1fcb)
+
+Modificamos los archivos pom.xml de cada proyecto y desde el comando de Maven creamos cada contenedor como por ejemplo con Accounts:
+
+![imagenes_iniciales_4](https://github.com/user-attachments/assets/97d84bed-ae0c-4480-b251-a0e6fcf6eeee)
+
+Al final tendremos las siguientes imágenes:
+
+![imagenes_iniciales_5](https://github.com/user-attachments/assets/dd7e4e4e-c0b6-464a-9a34-39b872ba7abb)
+
+
+
