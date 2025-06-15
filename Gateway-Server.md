@@ -109,4 +109,6 @@ Finalmente, para apagar los contenedores y eliminarlos (Las imágenes siguen exi
 
 ![docker compose 6](https://github.com/user-attachments/assets/220e1aee-4dc0-41ea-98fa-8c3d259321ab)
 
+**Bibliografía:**
 
+* Curso Udemy EazyBytes Microservicios 
