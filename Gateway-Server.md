@@ -18,3 +18,4 @@ Para hacer uso de este servicio, se debe agregar la libreria **Gateway Spring Cl
 * Spring Boot actuator
 * Spring Boot Dev Tools (solo para ambientes no productivos)
 
+En el archivo **_application.yml_** del proyecto se configura la conexion con Eureka para usar los servicios descubiertos colocando el valor de **True** en la propiedad **spring.cloud.gateway.discovery.locator.enabled** al igual que las otras propiedades para conectarse a Eureka Server y Config Server. Esto esta en el Tag V.6.0 del repositorio.
