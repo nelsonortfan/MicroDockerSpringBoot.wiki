@@ -6,8 +6,15 @@ Otras funcionalidades que tiene es el control de recuperación de microservicios
 
 ![imagen](https://github.com/user-attachments/assets/64189c58-1c09-4d53-b413-058bee0c1c2a)
 
-Anteriormente en Spring se usaba la libreria **Zuul** pero ahora se prefiere usar **Spring Cloud Gateway** gracias a su fácil integración con Eureka Server, servicios de no bloqueo e integración con servicios de recuperación como Circuit Breaker.
+Anteriormente en Spring se usaba la libreria **Zuul** pero ahora se prefiere usar **Spring Cloud Gateway** gracias a su fácil integración con Eureka Server, servicios de no bloqueo e integración con servicios de recuperación como Circuit Breaker (ademas que esta basado en servicios reactivos como WebFlux).
 
 ## Uso de Spring Cloud Gateway en proyectos
 
-Para hacer uso de este servicio, se debe agregar la libreria 
+Para hacer uso de este servicio, se debe agregar la libreria **Gateway Spring Cloud Routing (Reactive Gateway)**. Para ello se crea un proyecto denominado gatewayserver con las siguientes dependencias que tiene relacion con Eureka Server (pasa usar los servicios descubiertos de este ultimo) y con el Config Server para leer las propiedades:
+
+* Gateway Spring Cloud Routing (Reactive Gateway)
+* Eureka Discovery Client
+* Config Client Spring Cloud
+* Spring Boot actuator
+* Spring Boot Dev Tools (solo para ambientes no productivos)
+
