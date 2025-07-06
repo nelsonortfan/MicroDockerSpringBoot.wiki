@@ -58,7 +58,7 @@ Esta sera la respuesta:
 
 ![endpoint 10](https://github.com/user-attachments/assets/6ca7fecc-bab4-4636-8157-471d762b5fbd)
 
-Si quitamos en la petición en el scope la opcion openId, veremos esta respuesta:
+Si quitamos en la petición en el scope la opción openId, veremos esta respuesta:
 
 ![endpoint 11](https://github.com/user-attachments/assets/2894681f-8c14-4d04-af7d-10e0507d7de4)
 
@@ -66,4 +66,42 @@ Si quitamos en la petición en el scope la opcion openId, veremos esta respuesta
 
 # Configuración Gatewayserver
 
+En el proyecto de Gateway Server, se agregan las siguientes dependencias en el archivo pom.xml para que se pueda trabajar con Keycloak:
 
+![Gateway 13](https://github.com/user-attachments/assets/4c3f0e74-0510-409d-b4ba-c6b295a041c3)
+
+Modificamos la aplicación creando una clase que nos permita acceder a las peticiones POST estando autenticado mientras que los GET no tienen restricción:
+
+![Gateway 14](https://github.com/user-attachments/assets/1f9204c6-c9b5-4000-982a-1fccf4d59e51)
+
+En el archivo de properties, copiamos la url de Keycloak para poderse conectar y validar:
+
+![Gateway 15](https://github.com/user-attachments/assets/5aad87e4-489b-48dd-b28e-9e997a73b0da)
+
+Iniciamos todos los servicios, dejando de ultimas el Gateway:
+
+![Gateway 16](https://github.com/user-attachments/assets/0bb1638f-ea84-4b67-a3eb-cbd17c79c8f9)
+
+Vemos que las peticiones GET no requieren autenticación:
+
+![Gateway 17](https://github.com/user-attachments/assets/6fb3d282-ff88-40b0-8356-002066178057)
+
+Si hacemos una peticion POST fallara porque no esta autorizado:
+
+![Gateway 18](https://github.com/user-attachments/assets/760d7bf9-9e92-4f41-82f4-a391ae34cc30)
+
+Vamos a la pestaña **Authorization** y vemos la configuración usando OAUTH 2.0, copiamos la clave secreta del cliente:
+
+![Gateway 19](https://github.com/user-attachments/assets/243c7d5c-881b-4825-8619-d62ac246e491)
+
+Bajamos y le damos la opción de crear un nuevo token, el cual usaremos:
+
+![Gateway 20](https://github.com/user-attachments/assets/d9d4f415-be8c-478c-87a2-ed3c6649e264)
+
+![Gateway 20b](https://github.com/user-attachments/assets/cb25061f-718a-4962-a63f-d62523d18fba)
+
+![Gateway 22](https://github.com/user-attachments/assets/37e1146b-94d1-49d0-96b3-b117b22ff78a)
+
+Volvemos a enviar la petición POST y sera satisfactoria:
+
+![Gateway 23](https://github.com/user-attachments/assets/a5364f64-8ad9-432c-a1ce-7de1b012b40b)
