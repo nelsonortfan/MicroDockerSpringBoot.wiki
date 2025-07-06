@@ -190,6 +190,23 @@ Abrimos la Collection de Postman y esta vez usaremos las peticiones que dicen Au
 
 ![Authortization Code 47](https://github.com/user-attachments/assets/9f4e8039-41e1-41f8-b35b-fb93daf51950)
 
+Procedemos a generar el token y automáticamente se abrirá la pagina para autenticarnos con el usuario creado (antes de ello, cerrar todos los navegadores ya que lo estamos hacienndo desde POSTMAN simulando un cliente UI):
+
+![Authortization Code 48](https://github.com/user-attachments/assets/55b1cbc3-ae0e-49c5-ac7e-58862a1ba7b7)
+
+![Authortization Code 49](https://github.com/user-attachments/assets/36a71668-f9bd-4738-bae7-b241060150c0)
+
+![Authortization Code 50](https://github.com/user-attachments/assets/67fdc403-9abb-4a7f-9ca3-3ab3d9d0dd63)
+
+![Authortization Code 51](https://github.com/user-attachments/assets/c5697eba-2645-4546-9a40-fd38e05da580)
+
+![Authortization Code 52](https://github.com/user-attachments/assets/574b14d1-2933-4dc1-9ec3-5696fc03e9c8)
+
+Volvemos a hacer la petición POST con el token y ahora sera satisfactoria:
+
+![Authortization Code 53](https://github.com/user-attachments/assets/3d17fd62-aa15-435d-b29c-ba009f27a210)
+
+En esta parte no hay modificación de código, se usa la misma versión anterior.
 
 
 
