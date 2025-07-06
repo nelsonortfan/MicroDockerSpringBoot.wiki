@@ -2,7 +2,7 @@
 - [Client Credentials](#Client-Credentials)
 - [Configuración Gatewayserver](#Configuración-Gatewayserver)
 - [Autenticación por Roles](#Autenticación-por-Roles)
-- [Contenerización de los servicios](#Contenerización-de-los-servicios)
+- [Registrar Cliente y Usuario Final](#Registrar-Cliente-y-Usuario-Final)
 
 # Keycloak Server
 
@@ -135,4 +135,42 @@ Si tomáramos un token generado y lo pasáramos por una herramienta **JWT** vere
 ![Role 32](https://github.com/user-attachments/assets/fd016528-19cc-4b56-82d6-ee292a1a46c8)
 
 Se modifica la aplicación de Gatewayserver para que se haga el control por roles y para que del token obtenga el rol. Algo interesante es que Spring Boot usa por configuración los roles usando el prefijo **"ROLE_"** por eso se agrega en la lógica para concatenarlo con lo que obtiene del token y así pueda saber el rol. Las modificaciones de este cambio se ven en la versión (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.2). 
+
+# Registrar Cliente y Usuario Final
+
+Este es el flujo comúnmente usando ya que exige al usuario final loguearse para validar la creación del Token. Esto es Authorization Code.
+
+Comenzamos creando un nuevo cliente:
+
+![Authortization Code 33](https://github.com/user-attachments/assets/43ce5f79-fe58-499a-8848-bcab07d3ec50)
+
+Habilitamos la autenticación del cliente y el flujo de autenticación es el estándar:
+
+![Authortization Code 34](https://github.com/user-attachments/assets/3285b62c-7bde-4b4c-be40-a98f5acd99e4)
+
+En las urls, por el momento dejaremos en valor * que significa cualquiera para las opciones **Valid direct URIs** y **Web origins**, en la vida real se controla colocando los dominios específicos que queramos controlar:
+
+![Authortization Code 35](https://github.com/user-attachments/assets/863dacdf-0d63-40ab-a659-3fe4d2513e4e)
+
+Vemos la confirmación de la creación:
+
+![Authortization Code 36](https://github.com/user-attachments/assets/dbac87e2-1561-4747-9775-0eaa2d0aaddb)
+
+En la opción de **Credentials** veremos el secreto del cliente:
+
+![Authortization Code 37](https://github.com/user-attachments/assets/31d9964e-e40a-4a65-ae3e-9b86af4c8710)
+
+Ahora procedemos a crear un usuario en la opción Users:
+
+![Authortization Code 38](https://github.com/user-attachments/assets/0fc3b1be-c6e2-4af4-9e82-19ae4de0978b)
+
+![Authortization Code 39](https://github.com/user-attachments/assets/08f8c957-fd6e-4df2-8e3c-279716001c05)
+
+Veremos que el usuario es creado:
+
+![Authortization Code 40](https://github.com/user-attachments/assets/8c09e82d-90b5-48e4-a007-56836ec4a604)
+
+
+
+
  
