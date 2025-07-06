@@ -48,8 +48,22 @@ Si damos click veremos todas las urls necesarias:
 
 ![endpoint 7](https://github.com/user-attachments/assets/d2ba5be9-dd06-406a-894e-6c193194c2e5)
 
-Desde Postman haremos una petición POST hacia el endpoint token_endpoint con la siguiente configuracion 
+Desde Postman haremos una petición POST hacia el endpoint token_endpoint con la siguiente configuración agregando el cliente ID y el secreto que vimos anteriormente. Incluimos también el Scope para que traiga un token adicional con mas información:
 
 ![endpoint 8](https://github.com/user-attachments/assets/84fadf87-fc82-4b7f-a8b3-6c860c3218f7)
+
+Esta sera la respuesta:
+
+![endpoint 9](https://github.com/user-attachments/assets/38edc7b3-2512-4f5d-bd5f-336cc8a20472)
+
+![endpoint 10](https://github.com/user-attachments/assets/6ca7fecc-bab4-4636-8157-471d762b5fbd)
+
+Si quitamos en la petición en el scope la opcion openId, veremos esta respuesta:
+
+![endpoint 11](https://github.com/user-attachments/assets/2894681f-8c14-4d04-af7d-10e0507d7de4)
+
+![endpoint 12](https://github.com/user-attachments/assets/5262181d-6820-45b6-913f-861f618b9b90)
+
+# Configuración Gatewayserver
 
 
