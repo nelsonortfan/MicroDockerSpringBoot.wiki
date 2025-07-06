@@ -105,3 +105,9 @@ Bajamos y le damos la opción de crear un nuevo token, el cual usaremos:
 Volvemos a enviar la petición POST y sera satisfactoria:
 
 ![Gateway 23](https://github.com/user-attachments/assets/a5364f64-8ad9-432c-a1ce-7de1b012b40b)
+
+Para los otros servicios (Cards y Loans) repetimos el proceso y debe ser exitoso:
+
+![Gateway 24](https://github.com/user-attachments/assets/d64837c1-437f-4908-8e3a-0ad5a0352f5d)
+
+Esta version del codigo es la V.7.1. del repositorio (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.1) 
