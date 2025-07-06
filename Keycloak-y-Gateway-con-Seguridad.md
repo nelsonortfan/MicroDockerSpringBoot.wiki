@@ -170,6 +170,26 @@ Veremos que el usuario es creado:
 
 ![Authortization Code 40](https://github.com/user-attachments/assets/8c09e82d-90b5-48e4-a007-56836ec4a604)
 
+En la opción de Credentials procedemos a crear un password, le quitamos la opción de temporal para que no tenga que modificarla:
+
+![Authortization Code 41](https://github.com/user-attachments/assets/65f4ead9-9f52-4807-9db5-1fc62f7180b0)
+
+![Authortization Code 42](https://github.com/user-attachments/assets/396cdb17-5bca-4382-a674-7c225bc8b9c1)
+
+![Authortization Code 43](https://github.com/user-attachments/assets/8122acfb-a390-4133-8dfb-ed94ba31e088)
+
+Luego sobre el usuario escogemos la pestaña **Role mappping** y le asignamos los roles que creamos con anterioridad:
+
+![Authortization Code 44](https://github.com/user-attachments/assets/0236dee1-2831-44e9-8b20-f8103e6b82aa)
+
+![Authortization Code 45](https://github.com/user-attachments/assets/0cd083a0-f905-4bfb-9378-1ba8b91be7a4)
+
+![Authortization Code 46](https://github.com/user-attachments/assets/1f934883-468e-4584-9523-ea01788f45f5)
+
+Abrimos la Collection de Postman y esta vez usaremos las peticiones que dicen AuthCode. Copiamos el secret del cliente y vemos que hay una variable state, la cual tiene un valor random y se usa para manejar ataques **CSRF**:
+
+![Authortization Code 47](https://github.com/user-attachments/assets/9f4e8039-41e1-41f8-b35b-fb93daf51950)
+
 
 
 
