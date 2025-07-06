@@ -1,6 +1,6 @@
 - [Keycloak Server](#Keycloak-Server)
 - [Client Credentials](#Client-Credentials)
-- [Arquitectura Gateway Server](#Arquitectura-Gateway-Server)
+- [Configuración Gatewayserver](#Configuración-Gatewayserver)
 - [Modificación de rutas](#Modificación-de-rutas)
 - [Contenerización de los servicios](#Contenerización-de-los-servicios)
 
