@@ -19,6 +19,11 @@ Una vez iniciado, abrimos la consola en el puerto 7080 ya que el 8080 esta siend
 
 # Client Credentials
 
+Usada para conectar APIs entre si. Es la mas simple y se usa solo si no existen UI o usuarios finales en el proceso:
+
+![imagen](https://github.com/user-attachments/assets/bbc5a05f-fe1d-4741-98c2-050ba9f52b37)
+
+
 Empezaremos creando un cliente que use la opción Client Credentials. Con esta opción, el Gatewayserver se encarga de todo y no es necesario que el usuario final tenga que loguear en Keycloak para ser validado. Vamos a Keycloak y creamos un cliente con el nombre **eazybank-callcenter-cc** con la descripción y diciendo que es un cliente tipo OpenID Connect. Damos click en Next:
 
 ![Cliente 0](https://github.com/user-attachments/assets/5696dea3-79cb-46dc-963d-1794bf2fedb2)
@@ -139,7 +144,9 @@ Se modifica la aplicación de Gatewayserver para que se haga el control por role
 
 # Registrar Cliente y Usuario Final
 
-Este es el flujo comúnmente usando ya que exige al usuario final loguearse para validar la creación del Token. Esto es Authorization Code.
+Este es el flujo comúnmente usando ya que existe el usuario final y una UI que hará que haga login para la creación del Token. Esto es Authorization Code. En este caso, al no tener una UI, usaremos POSTMAN para simularlo.
+
+![imagen](https://github.com/user-attachments/assets/d9e39ef9-03fb-4521-9c0a-e4f0edad6e1c)
 
 Comenzamos creando un nuevo cliente:
 
