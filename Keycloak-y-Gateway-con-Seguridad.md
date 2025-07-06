@@ -19,10 +19,9 @@ Una vez iniciado, abrimos la consola en el puerto 7080 ya que el 8080 esta siend
 
 # Client Credentials
 
-Usada para conectar APIs entre si. Es la mas simple y se usa solo si no existen UI o usuarios finales en el proceso:
+Usada para conectar APIs entre si. Es la mas simple y se usa **solo si no existen UI o usuarios finales** en el proceso:
 
 ![imagen](https://github.com/user-attachments/assets/bbc5a05f-fe1d-4741-98c2-050ba9f52b37)
-
 
 Empezaremos creando un cliente que use la opción Client Credentials. Con esta opción, el Gatewayserver se encarga de todo y no es necesario que el usuario final tenga que loguear en Keycloak para ser validado. Vamos a Keycloak y creamos un cliente con el nombre **eazybank-callcenter-cc** con la descripción y diciendo que es un cliente tipo OpenID Connect. Damos click en Next:
 
