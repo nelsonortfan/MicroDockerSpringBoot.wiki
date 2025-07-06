@@ -113,3 +113,24 @@ Para los otros servicios (Cards y Loans) repetimos el proceso y debe ser exitoso
 Esta version del codigo es la V.7.1. del repositorio (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.1) 
 
 # Autenticación por Roles
+
+Ahora vamos a hacer la autenticacion por Roles. Empezamos en **Realm roles** en Keycloak  y creamos los roles de ACCOUNTS, CARDS y LOANS:
+
+![Role 25](https://github.com/user-attachments/assets/06c520f8-d82d-4b59-8378-d25daa9c1a72)
+
+![Role 26](https://github.com/user-attachments/assets/735985a8-6ccd-43a5-bfc3-b23c7ab504cf)
+
+Luego vamos al cliente que creamos y seleccionamos la pestaña **Service accounts roles**:
+
+![Role 28](https://github.com/user-attachments/assets/72faef39-a177-4150-b3f0-afd83c5b8c2d)
+
+Y le asignamos los roles que creamos:
+
+![Role 30](https://github.com/user-attachments/assets/0d6a0702-b478-46cb-8ae1-c7c8ee257e6d)
+
+![Role 31](https://github.com/user-attachments/assets/f328aa67-4af3-4af8-883a-fcbdcd3368af)
+
+Si tomáramos un token generado y lo pasáramos por una herramienta **JWT** veremos que los roles vienen en el Payload en la clave realm_access:
+
+![Role 32](https://github.com/user-attachments/assets/fd016528-19cc-4b56-82d6-ee292a1a46c8)
+ 
