@@ -38,5 +38,18 @@ Si damos click en la pestaña de Credenciales veremos el secret del cliente el c
 
 ![cliente 4](https://github.com/user-attachments/assets/68f41a6d-1ce9-4dad-9e7d-cc672302c64f)
 
+En la opcion de Realm settings del Realm Master, podemos ver la url de los endpoints que usaremos desde nuestro microservicio Gateway para comunicarnos:
+
+![endpoint 5](https://github.com/user-attachments/assets/e44483c4-84aa-4169-be92-8a3059e6b724)
+
+![endpoint 6](https://github.com/user-attachments/assets/51a9cbe6-eab2-4933-bc7a-1c7f98a83d50)
+
+Si damos click veremos todas las urls necesarias:
+
+![endpoint 7](https://github.com/user-attachments/assets/d2ba5be9-dd06-406a-894e-6c193194c2e5)
+
+Desde Postman haremos una petición POST hacia el endpoint token_endpoint con la siguiente configuracion 
+
+![endpoint 8](https://github.com/user-attachments/assets/84fadf87-fc82-4b7f-a8b3-6c860c3218f7)
 
 
