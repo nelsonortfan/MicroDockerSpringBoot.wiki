@@ -3,6 +3,7 @@
 - [Configuración Gatewayserver](#Configuración-Gatewayserver)
 - [Autenticación por Roles](#Autenticación-por-Roles)
 - [Registrar Cliente y Usuario Final](#Registrar-Cliente-y-Usuario-Final)
+- [Docker Compose](#Docker-Compose)
 
 # Keycloak Server
 
@@ -208,6 +209,37 @@ Volvemos a hacer la petición POST con el token y ahora sera satisfactoria:
 
 En esta parte no hay modificación de código, se usa la misma versión anterior.
 
+# Docker Compose
 
+Comenzamos actualizando los archivos pom.xml para dejar la versión **S12** de las imágenes, las creamos localmente en Docker y las subimos al repositorio DockerHub. Luego sobre el archivo de Docker Compose agregamos un servicio para crear una imagen de Keycloak:
 
+![Docker 57a](https://github.com/user-attachments/assets/8d07d4be-59e1-4939-bfd2-61a9b6bc1617)
+
+En los microservicios de Accounts, Loans y Cards, retiramos el mapeo de puertos para que no puedan estar expuestos al exterior y solo sea el Gateway el que puede acceder a el:
+
+![Docker 57b](https://github.com/user-attachments/assets/defcf86e-692c-4a72-aee1-1d7642f9340a)
+
+En el servicio de Gatewayserver, agregamos la variable de ambiente para que conecte con Keycloak. Dejamos el puerto 8080 ya que en la red interna ese es donde Keycloak inicializa:
+
+![Docker 57c](https://github.com/user-attachments/assets/27c225b8-adc5-479d-ad21-8fdab9ac2726)
+
+Luego, ejecutamos el comando para inicializar el docker compose con la opción **-d** para que lo haga por debajo sin tanta información a mostrar:
+
+`docker compose up -d`
+
+![Docker 57](https://github.com/user-attachments/assets/d45bbdb3-4eff-4f4d-9ca6-b8ebbc17447b)
+
+Veremos que se crea en Docker:
+
+![Docker 58](https://github.com/user-attachments/assets/a126ff30-559c-4fd1-8363-045b72da8efe)
+
+Ya que el contenedor de Keycloak es uno nuevo, necesitamos hacer todas las configuraciones anteriores de crear clientes, roles y usuario para poder hacer las pruebas.
+
+Una vez las pruebas sean finalizadas, se destruyen los contenedores:
+
+`docker compose down`
+
+![Docker 59](https://github.com/user-attachments/assets/61fd8bc5-546c-4fa3-b77e-e7ac320802f7)
+
+La versión de este código esta en el repositorio: (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.3)
  
