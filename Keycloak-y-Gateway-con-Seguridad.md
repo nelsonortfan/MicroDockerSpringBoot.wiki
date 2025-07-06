@@ -1,7 +1,7 @@
 - [Keycloak Server](#Keycloak-Server)
 - [Client Credentials](#Client-Credentials)
 - [Configuración Gatewayserver](#Configuración-Gatewayserver)
-- [Modificación de rutas](#Modificación-de-rutas)
+- [Autenticación por Roles](#Autenticación-por-Roles)
 - [Contenerización de los servicios](#Contenerización-de-los-servicios)
 
 # Keycloak Server
@@ -111,3 +111,5 @@ Para los otros servicios (Cards y Loans) repetimos el proceso y debe ser exitoso
 ![Gateway 24](https://github.com/user-attachments/assets/d64837c1-437f-4908-8e3a-0ad5a0352f5d)
 
 Esta version del codigo es la V.7.1. del repositorio (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.1) 
+
+# Autenticación por Roles
