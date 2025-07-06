@@ -1,1 +1,15 @@
-Keycloak y Gateway con Seguridad
+- [Keycloak Server](#Keycloak-Server)
+- [Uso de Spring Cloud Gateway en proyectos](#Uso-de-Spring-Cloud-Gateway-en-proyectos)
+- [Arquitectura Gateway Server](#Arquitectura-Gateway-Server)
+- [Modificación de rutas](#Modificación-de-rutas)
+- [Contenerización de los servicios](#Contenerización-de-los-servicios)
+
+# Keycloak Server
+
+Comenzamos haciendo la instalacion de Keycloak, en este caso usaremos una imagen de Docker para lo cual ejecutamos el siguiente comando:
+
+`docker run -d -p 7080:8080 -e KC_BOOTSTRAP_ADMIN_USERNAME=admin -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:26.2.5 start-dev`
+
+Veremos que se crea correctamente:
+
+![Docker keycloak Inicio](https://github.com/user-attachments/assets/6b32722d-417b-4aaa-9574-852e030b9a53)
