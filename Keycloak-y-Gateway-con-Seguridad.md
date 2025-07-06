@@ -130,7 +130,9 @@ Y le asignamos los roles que creamos:
 
 ![Role 31](https://github.com/user-attachments/assets/f328aa67-4af3-4af8-883a-fcbdcd3368af)
 
-Si tomáramos un token generado y lo pasáramos por una herramienta **JWT** veremos que los roles vienen en el Payload en la clave realm_access:
+Si tomáramos un token generado y lo pasáramos por una herramienta **JWT** veremos que los roles vienen en el Payload en la clave **realm_access**:
 
 ![Role 32](https://github.com/user-attachments/assets/fd016528-19cc-4b56-82d6-ee292a1a46c8)
+
+Se modifica la aplicación de Gatewayserver para que se haga el control por roles y para que del token obtenga el rol. Algo interesante es que Spring Boot usa por configuración los roles usando el prefijo "ROLE_" por eso se agrega en la lógica para concatenarlo con lo que obtiene del token y así pueda saber el rol. Las modificaciones de este cambio se ven en la versión (https://github.com/nelsonortfan/MicroDockerSpringBoot/tree/V.7.2). 
  
