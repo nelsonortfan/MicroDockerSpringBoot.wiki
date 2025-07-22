@@ -25,3 +25,23 @@ En el archivo **pom.xml** agregaremos la dependencia de Spring cloud starter fun
 
 <img width="1403" height="652" alt="proyecto message 4" src="https://github.com/user-attachments/assets/c1c0593b-a37c-421b-9d50-c8c28b6f4636" />
 
+Agregamos 2 breakpoints en los logs para que podamos ver los resultados:
+
+<img width="1050" height="791" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
+
+Luego abrimos la Collection de Postman y hacemos las peticiones REST cuyos endpoints son iguales a los nombres de los Beans:
+
+<img width="1352" height="775" alt="proyecto message 6" src="https://github.com/user-attachments/assets/31866802-0030-4b90-9713-902bbd801e12" />
+
+<img width="1845" height="786" alt="proyecto message 7" src="https://github.com/user-attachments/assets/b1474184-5d85-492f-bd1b-17cf3872646b" />
+
+Si intentamos enviar la tercera petición de la Collection fallara ya que no esta configurado para que los 2 Beans funcionen como una sola lógica:
+
+<img width="1852" height="826" alt="proyecto message 8" src="https://github.com/user-attachments/assets/90305299-8db4-4531-bdb4-bc3d5badeb4b" />
+
+Para arreglarlo, vamos al archivo **application.yml** y definimos el endpoint bajo la propiedad **spring.cloud.function.definition**, también cambiamos el puerto de inicio para que no entre en conflicto con el microservicio Accounts:
+
+<img width="1047" height="377" alt="proyecto message 9" src="https://github.com/user-attachments/assets/5c0e5ddd-1098-40ba-9376-fb0cfd2f4dc8" />
+
+
+ 
