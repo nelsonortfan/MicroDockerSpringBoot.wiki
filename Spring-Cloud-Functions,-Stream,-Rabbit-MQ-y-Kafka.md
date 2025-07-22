@@ -43,5 +43,12 @@ Para arreglarlo, vamos al archivo **application.yml** y definimos el endpoint ba
 
 <img width="1047" height="300" alt="proyecto message 9" src="https://github.com/user-attachments/assets/5c0e5ddd-1098-40ba-9376-fb0cfd2f4dc8" />
 
-Iniciamos de nuevo 
+Iniciamos de nuevo el microservicio y esta vez funcionara sin inconveniente:
+
+<img width="1847" height="820" alt="proyecto message 10" src="https://github.com/user-attachments/assets/95a4960e-77f3-4fcd-8bed-513f783e7626" />
+
+Vemos también los Logs en consola y se visualizan los mensajes:
+
+<img width="1782" height="498" alt="proyecto message 11" src="https://github.com/user-attachments/assets/b083ca5b-c1e1-4bde-bef7-36fad7f9af2f" />
+ 
  
