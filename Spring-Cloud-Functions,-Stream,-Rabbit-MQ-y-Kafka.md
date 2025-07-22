@@ -1,6 +1,6 @@
 - [Spring Cloud Functions](#Spring-Cloud-Functions)
 - [Spring Cloud Stream](#Spring-Cloud-Stream)
-- [Configuración Gatewayserver](#Configuración-Gatewayserver)
+- [Rabbit MQ](#Rabbit-MQ)
 - [Autenticación por Roles](#Autenticación-por-Roles)
 - [Registrar Cliente y Usuario Final](#Registrar-Cliente-y-Usuario-Final)
 - [Docker Compose](#Docker-Compose)
@@ -88,7 +88,27 @@ Modificamos la clase AccountServiceImpl para poder primero log de los mensajes y
 
 <img width="1858" height="500" alt="spring_cloud_stream 21" src="https://github.com/user-attachments/assets/9bbcf0a7-17fc-4868-b3aa-1a7cde44e0b3" />
 
+#Rabbit MQ
 
+Vamos a la pagina de Rabbit MQ para poder descargar la imagen y ejecutarla desde nuestro Docker:
+
+<img width="1507" height="500" alt="spring_cloud_stream 22" src="https://github.com/user-attachments/assets/cde1a493-0264-4204-99ee-cc20cd615fe3" />
+
+El comando es:
+
+`docker run -d -it --rm --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:4-management`
+
+Veremos que se crea la imagen:
+
+<img width="1285" height="516" alt="spring_cloud_stream 23" src="https://github.com/user-attachments/assets/0f14d72d-a3aa-43ba-a8fa-3bf4d5965cab" />
+
+<img width="1918" height="500" alt="spring_cloud_stream 24" src="https://github.com/user-attachments/assets/d85f493b-16a4-4858-9b79-bd8647874dd4" />
+
+Iniciamos los microservicios en el orden que se ve la imagen (No se incluye LOANS ni CARDS por tema de simplicidad):
+
+<img width="1918" height="533" alt="spring_cloud_stream 25" src="https://github.com/user-attachments/assets/61cd8ebb-9e23-4c2b-a891-686a2d0ca3f3" />
+
+Previo a esto, iniciamos el servidor de Keycloak también en el contenedor.
 
 
 
