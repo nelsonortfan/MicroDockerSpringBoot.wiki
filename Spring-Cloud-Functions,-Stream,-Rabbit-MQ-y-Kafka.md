@@ -9,39 +9,39 @@
 
 Comenzamos creando el siguiente proyecto **message** en Spring Initializr con las siguientes características y agregando la dependencia de **Function Spring Cloud**:
 
-<img width="1830" height="868" alt="proyecto message 1" src="https://github.com/user-attachments/assets/64ecbffa-bcb2-47de-93dc-1dcca2f4cedb" />
+<img width="1830" height="500" alt="proyecto message 1" src="https://github.com/user-attachments/assets/64ecbffa-bcb2-47de-93dc-1dcca2f4cedb" />
 
 Luego de descomprimimos este proyecto y lo agregamos a los demas microservicios. Dentro de este creamos el paquete **dto** y en el el Record AccountsMsgDto:
 
-<img width="1842" height="507" alt="proyecto message 2" src="https://github.com/user-attachments/assets/42d41a82-e6b5-4d42-a5f1-2fd114fcc36c" />
+<img width="1842" height="500" alt="proyecto message 2" src="https://github.com/user-attachments/assets/42d41a82-e6b5-4d42-a5f1-2fd114fcc36c" />
 
 Creamos otro paquete llamado **functions** y en el la clase **MessageFunctions** con los siguientes Beans haciendo uso de las Functions que ofrece Java. En el primer Bean la entrada sera un objeto del tipo AccountsMsgDto al igual que su salida, mientras que en el segundo Bean la entrada sera AccountsMsgDto y la salida sera un Long:
 
-<img width="1688" height="837" alt="proyecto message 3" src="https://github.com/user-attachments/assets/c8939746-e33e-432f-a14e-e65d525d5dbd" />
+<img width="1688" height="500" alt="proyecto message 3" src="https://github.com/user-attachments/assets/c8939746-e33e-432f-a14e-e65d525d5dbd" />
 
 Estos Beans son para mostrar que los mensajes se han enviado correctamente.
 
 En el archivo **pom.xml** agregaremos la dependencia de Spring cloud starter functions web que nos permitira que nuestros Beans sean expuestos como endpoints REST que se pueden consultar:
 
-<img width="1403" height="652" alt="proyecto message 4" src="https://github.com/user-attachments/assets/c1c0593b-a37c-421b-9d50-c8c28b6f4636" />
+<img width="1403" height="500" alt="proyecto message 4" src="https://github.com/user-attachments/assets/c1c0593b-a37c-421b-9d50-c8c28b6f4636" />
 
 Agregamos 2 breakpoints en los logs para que podamos ver los resultados:
 
-<img width="1050" height="791" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
+<img width="1050" height="500" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
 
 Luego abrimos la Collection de Postman y hacemos las peticiones REST cuyos endpoints son iguales a los nombres de los Beans:
 
-<img width="1352" height="775" alt="proyecto message 6" src="https://github.com/user-attachments/assets/31866802-0030-4b90-9713-902bbd801e12" />
+<img width="1352" height="500" alt="proyecto message 6" src="https://github.com/user-attachments/assets/31866802-0030-4b90-9713-902bbd801e12" />
 
-<img width="1845" height="786" alt="proyecto message 7" src="https://github.com/user-attachments/assets/b1474184-5d85-492f-bd1b-17cf3872646b" />
+<img width="1845" height="500" alt="proyecto message 7" src="https://github.com/user-attachments/assets/b1474184-5d85-492f-bd1b-17cf3872646b" />
 
 Si intentamos enviar la tercera petición de la Collection fallara ya que no esta configurado para que los 2 Beans funcionen como una sola lógica:
 
-<img width="1852" height="826" alt="proyecto message 8" src="https://github.com/user-attachments/assets/90305299-8db4-4531-bdb4-bc3d5badeb4b" />
+<img width="1852" height="500" alt="proyecto message 8" src="https://github.com/user-attachments/assets/90305299-8db4-4531-bdb4-bc3d5badeb4b" />
 
 Para arreglarlo, vamos al archivo **application.yml** y definimos el endpoint bajo la propiedad **spring.cloud.function.definition**, también cambiamos el puerto de inicio para que no entre en conflicto con el microservicio Accounts:
 
-<img width="1047" height="377" alt="proyecto message 9" src="https://github.com/user-attachments/assets/5c0e5ddd-1098-40ba-9376-fb0cfd2f4dc8" />
+<img width="1047" height="300" alt="proyecto message 9" src="https://github.com/user-attachments/assets/5c0e5ddd-1098-40ba-9376-fb0cfd2f4dc8" />
 
-
+Iniciamos de nuevo 
  
