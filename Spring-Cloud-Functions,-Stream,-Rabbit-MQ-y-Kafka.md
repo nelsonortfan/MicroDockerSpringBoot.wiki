@@ -13,7 +13,7 @@ Comenzamos creando el siguiente proyecto **message** en Spring Initializr con la
 
 Luego de descomprimimos este proyecto y lo agregamos a los demas microservicios. Dentro de este creamos el paquete **dto** y en el el Record AccountsMsgDto:
 
-<img width="1842" height="500" alt="proyecto message 2" src="https://github.com/user-attachments/assets/42d41a82-e6b5-4d42-a5f1-2fd114fcc36c" />
+<img width="1830" height="400" alt="proyecto message 2" src="https://github.com/user-attachments/assets/42d41a82-e6b5-4d42-a5f1-2fd114fcc36c" />
 
 Creamos otro paquete llamado **functions** y en el la clase **MessageFunctions** con los siguientes Beans haciendo uso de las Functions que ofrece Java. En el primer Bean la entrada sera un objeto del tipo AccountsMsgDto al igual que su salida, mientras que en el segundo Bean la entrada sera AccountsMsgDto y la salida sera un Long:
 
@@ -27,7 +27,7 @@ En el archivo **pom.xml** agregaremos la dependencia de Spring cloud starter fun
 
 Agregamos 2 breakpoints en los logs para que podamos ver los resultados:
 
-<img width="1050" height="500" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
+<img width="900" height="400" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
 
 Luego abrimos la Collection de Postman y hacemos las peticiones REST cuyos endpoints son iguales a los nombres de los Beans:
 
@@ -64,7 +64,32 @@ De igual manera añadimos el plugin para poder crear después la imagen de Docke
 
 Luego, en el archivo **application.yml** bajo la propiedad de spring.cloud.stream agregaremos los bindings y le daremos nombres para poder identificar cuales serán de entrada y cuales de salida para enviar los mensajes al broker, al igual que los parámetros de conexión hacia el broker de Rabbit MQ:
 
-<img width="1230" height="702" alt="spring_cloud_stream 14" src="https://github.com/user-attachments/assets/6429776f-4664-445b-a26f-555f42e4379b" />
+<img width="1230" height="500" alt="spring_cloud_stream 14" src="https://github.com/user-attachments/assets/6429776f-4664-445b-a26f-555f42e4379b" />
+
+De igual manera, en el microservicio **Accounts** agregamos las dependencias para usar Spring Cloud Stream y conectarnos a Rabbit MQ:
+
+<img width="1477" height="500" alt="spring_cloud_stream 15" src="https://github.com/user-attachments/assets/50e56eef-cf91-49c4-a240-a5be6092b9e2" />
+
+En ese mismo microservicio, en el paquete **dto** creamos el siguiente Record:
+
+<img width="1407" height="327" alt="spring_cloud_stream 16" src="https://github.com/user-attachments/assets/a6521457-e6c8-4842-b866-668db2877ee7" />
+
+Configuramos el archivo **application.yml** para establecer el bind de salida al cual enviaremos el mensaje:
+
+<img width="1538" height="547" alt="spring_cloud_stream 17" src="https://github.com/user-attachments/assets/b82b2e05-48c9-4470-b07a-881b88dbc155" />
+
+Y las propiedades de conexión a Rabbit MQ:
+
+<img width="1603" height="482" alt="spring_cloud_stream 18" src="https://github.com/user-attachments/assets/4d233869-cfb2-4a32-9789-6bd3e47272ae" />
+
+Modificamos la clase AccountServiceImpl para poder primero log de los mensajes y segundo un Stream que nos ayudara a enviar los mensajes. Modificamos el código de la clase para crear una nueva Account para que se envíe al broker, incluso un método privado que hace eso:
+
+<img width="1752" height="418" alt="spring_cloud_stream 20" src="https://github.com/user-attachments/assets/35dfac9b-a604-4876-97a9-4685733a08fb" />
+
+<img width="1858" height="500" alt="spring_cloud_stream 21" src="https://github.com/user-attachments/assets/9bbcf0a7-17fc-4868-b3aa-1a7cde44e0b3" />
+
+
+
 
 
 
