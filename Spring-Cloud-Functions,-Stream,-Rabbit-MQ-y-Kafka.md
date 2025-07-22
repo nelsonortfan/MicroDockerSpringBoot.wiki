@@ -1,5 +1,5 @@
 - [Spring Cloud Functions](#Spring-Cloud-Functions)
-- [Client Credentials](#Client-Credentials)
+- [Spring Cloud Stream](#Spring-Cloud-Stream)
 - [Configuración Gatewayserver](#Configuración-Gatewayserver)
 - [Autenticación por Roles](#Autenticación-por-Roles)
 - [Registrar Cliente y Usuario Final](#Registrar-Cliente-y-Usuario-Final)
@@ -45,10 +45,27 @@ Para arreglarlo, vamos al archivo **application.yml** y definimos el endpoint ba
 
 Iniciamos de nuevo el microservicio y esta vez funcionara sin inconveniente:
 
-<img width="1847" height="820" alt="proyecto message 10" src="https://github.com/user-attachments/assets/95a4960e-77f3-4fcd-8bed-513f783e7626" />
+<img width="1847" height="500" alt="proyecto message 10" src="https://github.com/user-attachments/assets/95a4960e-77f3-4fcd-8bed-513f783e7626" />
 
 Vemos también los Logs en consola y se visualizan los mensajes:
 
-<img width="1782" height="498" alt="proyecto message 11" src="https://github.com/user-attachments/assets/b083ca5b-c1e1-4bde-bef7-36fad7f9af2f" />
+<img width="1782" height="300" alt="proyecto message 11" src="https://github.com/user-attachments/assets/b083ca5b-c1e1-4bde-bef7-36fad7f9af2f" />
  
- 
+
+# Spring Cloud Stream
+
+A continuación usaremos la librería Spring Cloud Stream, la cual nos permitirá conectarnos a Brokers como Rabbit MQ o Kafka de manera sencilla y sin tanta configuración. Adicional, internamente trabaja con Spring Cloud Function, razón por la cual retiramos las anteriores librerías del archivo **pom.xml**. También agregamos la dependencia que nos permitirá conectarnos a Rabbit MQ:
+
+<img width="1482" height="500" alt="spring_cloud_stream 12" src="https://github.com/user-attachments/assets/1a2299b8-df43-4b87-b831-1ce925b9ce64" />
+
+De igual manera añadimos el plugin para poder crear después la imagen de Docker:
+
+<img width="1471" height="500" alt="spring_cloud_stream 13" src="https://github.com/user-attachments/assets/4ee8dffc-0d3d-4b12-824c-d75e0be14480" />
+
+Luego, en el archivo **application.yml** bajo la propiedad de spring.cloud.stream agregaremos los bindings y le daremos nombres para poder identificar cuales serán de entrada y cuales de salida para enviar los mensajes al broker, al igual que los parámetros de conexión hacia el broker de Rabbit MQ:
+
+<img width="1230" height="702" alt="spring_cloud_stream 14" src="https://github.com/user-attachments/assets/6429776f-4664-445b-a26f-555f42e4379b" />
+
+
+
+
