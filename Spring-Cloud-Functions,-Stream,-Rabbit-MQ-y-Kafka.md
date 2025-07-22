@@ -27,7 +27,7 @@ En el archivo **pom.xml** agregaremos la dependencia de Spring cloud starter fun
 
 Agregamos 2 breakpoints en los logs para que podamos ver los resultados:
 
-<img width="900" height="400" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
+<img width="1000" height="400" alt="proyecto message 5" src="https://github.com/user-attachments/assets/97c1b047-175c-4b0a-ad66-c99697938565" />
 
 Luego abrimos la Collection de Postman y hacemos las peticiones REST cuyos endpoints son iguales a los nombres de los Beans:
 
@@ -88,7 +88,7 @@ Modificamos la clase AccountServiceImpl para poder primero log de los mensajes y
 
 <img width="1858" height="500" alt="spring_cloud_stream 21" src="https://github.com/user-attachments/assets/9bbcf0a7-17fc-4868-b3aa-1a7cde44e0b3" />
 
-#Rabbit MQ
+# Rabbit MQ
 
 Vamos a la pagina de Rabbit MQ para poder descargar la imagen y ejecutarla desde nuestro Docker:
 
@@ -102,13 +102,65 @@ Veremos que se crea la imagen:
 
 <img width="1285" height="516" alt="spring_cloud_stream 23" src="https://github.com/user-attachments/assets/0f14d72d-a3aa-43ba-a8fa-3bf4d5965cab" />
 
-<img width="1918" height="500" alt="spring_cloud_stream 24" src="https://github.com/user-attachments/assets/d85f493b-16a4-4858-9b79-bd8647874dd4" />
+<img width="1800" height="500" alt="spring_cloud_stream 24" src="https://github.com/user-attachments/assets/d85f493b-16a4-4858-9b79-bd8647874dd4" />
 
 Iniciamos los microservicios en el orden que se ve la imagen (No se incluye LOANS ni CARDS por tema de simplicidad):
 
-<img width="1918" height="533" alt="spring_cloud_stream 25" src="https://github.com/user-attachments/assets/61cd8ebb-9e23-4c2b-a891-686a2d0ca3f3" />
+<img width="1800" height="533" alt="spring_cloud_stream 25" src="https://github.com/user-attachments/assets/61cd8ebb-9e23-4c2b-a891-686a2d0ca3f3" />
 
 Previo a esto, iniciamos el servidor de Keycloak también en el contenedor.
+
+Ingresamos a la consola administradora de Rabbit MQ con usuario y password **guest** respectivamente:
+
+<img width="1236" height="308" alt="spring_cloud_stream 26" src="https://github.com/user-attachments/assets/5fa342c8-3f71-470f-a51d-657eec562220" />
+
+Veremos los Exchanges creados por nuestros microservicios, al igual que los Queues y streams:
+
+<img width="1363" height="500" alt="spring_cloud_stream 27" src="https://github.com/user-attachments/assets/a846cdc1-f47a-45d6-af79-89cadf15aa4a" />
+
+<img width="1918" height="500" alt="spring_cloud_stream 28" src="https://github.com/user-attachments/assets/6745248f-fa15-44a1-9231-bf4996cf68ee" />
+
+Luego de todo el proceso de obtener el Token y demás, enviamos la petición para crear una nueva Account:
+
+<img width="1855" height="500" alt="spring_cloud_stream 29" src="https://github.com/user-attachments/assets/de631da7-5729-467c-9760-0be5b144487f" />
+
+Veremos que en Rabbit MQ se ve que hubo movimiento con el mensaje enviado:
+
+<img width="972" height="500" alt="spring_cloud_stream 30" src="https://github.com/user-attachments/assets/ed86f889-81e6-4594-ad65-87e7b3fd8bf1" />
+
+Veremos la consola de logs de Accounts evidenciando que se envió el mensaje:
+
+<img width="1847" height="902" alt="spring_cloud_stream 31" src="https://github.com/user-attachments/assets/e3574b1c-b549-4a43-8a45-bdaed39294f1" />
+
+Y en la consola de Message que se recibió:
+
+<img width="1777" height="182" alt="spring_cloud_stream 32" src="https://github.com/user-attachments/assets/79a0d116-589b-4ec2-a459-9cb5058f597c" />
+
+Hacemos la configuración necesaria para enviar el mensaje de respuesta desde Message hacia Accounts. Algo importante es que en la tabla de Accounts se agrega un nuevo campo llamado **communication_SW** de tipo boolean que indica si se recibió el mensaje de respuesta. Se agrega también el binding de entrada y veremos en Rabbit MQ la siguiente configuración: 
+
+<img width="1491" height="902" alt="spring_cloud_stream 33" src="https://github.com/user-attachments/assets/7cc00adb-1549-438b-b92c-e26364ab9072" />
+
+<img width="1411" height="698" alt="spring_cloud_stream 34" src="https://github.com/user-attachments/assets/1b841e00-650d-4457-b238-b61e29fd0b85" />
+
+Detenemos el servicio de Message y le ponemos break points. Lo iniciamos en modo Debug:
+
+<img width="1918" height="852" alt="spring_cloud_stream 37" src="https://github.com/user-attachments/assets/413d2055-8054-4228-be04-83ced562ab15" />
+
+Desde Postman enviamos de nuevo una petición para crear un Account y vemos que aun no se recibe el mensaje de respuesta dado los break points ya que en la tabla el campo boolean esta en FALSE:
+
+<img width="1918" height="711" alt="spring_cloud_stream 35" src="https://github.com/user-attachments/assets/31ea2ba5-828f-4e70-b454-8e3abc5744c7" />
+
+<img width="1722" height="520" alt="spring_cloud_stream 36" src="https://github.com/user-attachments/assets/85030cd7-881d-4c6e-8e87-d0e30da39f70" />
+
+Ejecutamos step by step el servicio **Message** (botón similar a un Play-Pause cerca al botón de Stop) y veremos los mensajes en consola:
+
+<img width="1918" height="486" alt="spring_cloud_stream 38" src="https://github.com/user-attachments/assets/3911e843-36c9-4a66-8374-3188e5b84970" />
+
+<img width="1913" height="482" alt="spring_cloud_stream 39" src="https://github.com/user-attachments/assets/db3ef820-c7d8-4a67-8803-f9e09519ec3c" />
+
+Si revisamos de nuevo la tabla, veremos que el campo boolean ahora es TRUE, confirmando que se recibió el mensaje y la comunicación fue exitosa en los 2 sentidos:
+
+<img width="1756" height="528" alt="spring_cloud_stream 40" src="https://github.com/user-attachments/assets/9bf70e1a-4b27-41b6-b57f-ddbad34e6c3a" />
 
 
 
