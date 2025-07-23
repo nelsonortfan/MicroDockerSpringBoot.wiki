@@ -3,7 +3,7 @@
 - [Rabbit MQ](#Rabbit-MQ)
 - [Contenedores Docker con Rabbit MQ](#Contenedores-Docker-con-Rabbit-MQ)
 - [Kafka Server](#Kafka-Server)
-- [Docker Compose](#Docker-Compose)
+- [Contenedores Docker con Kafka](#Contenedores-Docker-con-Kafka)
 
 # Spring Cloud Functions
 
@@ -246,10 +246,18 @@ Y validamos en la base de datos que el campo booleano es True:
 
 <img width="1918" height="500" alt="kafka 61" src="https://github.com/user-attachments/assets/53071fb3-1817-4852-bdba-e2492e623730" />
 
- 
- 
+# Contenedores Docker con Kafka
 
+Para este punto creamos de nuevo las imagenes pero con el tag S14 y las enviamos a Docker Hub. Modificamos de nuevo el archivo **docker-compose** en el cual removemos el servicio de Rabbit MQ y agregamos el de Kafka, al igual que actualizamos la dependencia de los servicios Accounts y Message hacia el broker, esta vez hacia kafka. Los cambios se pueden ver en el codigo en la version [V.9.1](https://github.com/nelsonortfan/MicroDockerSpringBoot/commit/eb2f9e702052f4e23f709a548b277095ab0ae419) y proceddemos a crear la imagen:
 
+<img width="1812" height="436" alt="kafka docker 62" src="https://github.com/user-attachments/assets/77bf663f-3d1a-4021-af83-62c921667982" />
 
+Procedemos hacer de nuevo todas las pruebas y vemos que son exitosas al revisar los Logs de los microservicios Accounts y Message:
 
+<img width="1918" height="500" alt="kafka docker 63" src="https://github.com/user-attachments/assets/a4977cb7-a3fb-4770-9331-afb3b12a8b68" />
 
+<img width="1582" height="500" alt="kafka docker 64" src="https://github.com/user-attachments/assets/07e4ca48-d0eb-47c0-a563-afdad4afec66" />
+
+Procedemos a destruir los contenedores creados:
+
+<img width="1862" height="551" alt="kafka docker 65" src="https://github.com/user-attachments/assets/4cd18712-78e1-46f8-9ec4-210845007a2f" />
