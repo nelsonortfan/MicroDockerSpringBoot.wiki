@@ -2,7 +2,7 @@
 - [Spring Cloud Stream](#Spring-Cloud-Stream)
 - [Rabbit MQ](#Rabbit-MQ)
 - [Contenedores Docker con Rabbit MQ](#Contenedores-Docker-con-Rabbit-MQ)
-- [Registrar Cliente y Usuario Final](#Registrar-Cliente-y-Usuario-Final)
+- [Kafka Server](#Kafka-Server)
 - [Docker Compose](#Docker-Compose)
 
 # Spring Cloud Functions
@@ -166,17 +166,17 @@ Si revisamos de nuevo la tabla, veremos que el campo boolean ahora es TRUE, conf
 
 Ahora procedemos a crear las imágenes de Docker incluyendo el broker de Rabbit MQ. Creamos las imágenes de los microservicios que tenemos hasta el momento y de Message con la versión S13 y las enviamos al Docker Hub:
 
-<img width="1918" height="968" alt="Docker_rabbit_41" src="https://github.com/user-attachments/assets/cc54b54f-f98f-42f2-88d7-b09e0370a852" />
+<img width="1918" height="500" alt="Docker_rabbit_41" src="https://github.com/user-attachments/assets/cc54b54f-f98f-42f2-88d7-b09e0370a852" />
 
 <img width="1292" height="392" alt="Docker_rabbit_42" src="https://github.com/user-attachments/assets/4fb43fc3-b5ca-483d-890f-438c9f45f8bc" />
 
 Procedemos a modificar el archivo **docker-compose.yml** para agregar el servicio de Rabbit MQ:
 
-<img width="1351" height="682" alt="Docker_rabbit_42a" src="https://github.com/user-attachments/assets/fcc16774-e1c2-4c65-805b-8eb511debe26" />
+<img width="1351" height="500" alt="Docker_rabbit_42a" src="https://github.com/user-attachments/assets/fcc16774-e1c2-4c65-805b-8eb511debe26" />
 
 En el servicio de Accounts, agregamos la dependencia hacia el servicio de Rabbit MQ:
 
-<img width="1852" height="727" alt="Docker_rabbit_42b" src="https://github.com/user-attachments/assets/8c1f7731-11f2-4bd6-9cf9-9295c7957786" />
+<img width="1852" height="500" alt="Docker_rabbit_42b" src="https://github.com/user-attachments/assets/8c1f7731-11f2-4bd6-9cf9-9295c7957786" />
 
 Igualmente agregamos el servicio de Message:
 
@@ -184,17 +184,17 @@ Igualmente agregamos el servicio de Message:
 
 Procedemos a crear los contenedores de los servicios del archivo de docker compose:
 
-<img width="1852" height="490" alt="Docker_rabbit_43" src="https://github.com/user-attachments/assets/4b9d815b-295a-454f-9171-2d24b2324f0a" />
+<img width="1852" height="450" alt="Docker_rabbit_43" src="https://github.com/user-attachments/assets/4b9d815b-295a-454f-9171-2d24b2324f0a" />
 
-<img width="1790" height="695" alt="Docker_rabbit_44" src="https://github.com/user-attachments/assets/344192f3-7804-4d66-9db0-9bc850a7edb4" />
+<img width="1790" height="500" alt="Docker_rabbit_44" src="https://github.com/user-attachments/assets/344192f3-7804-4d66-9db0-9bc850a7edb4" />
 
 Hacemos las pruebas hechas antes con previa configuración de nuevo de Keycloat en la nueva imagen creada y vemos los logs de Accounts y Message que evidencian el correcto funcionamiento de todo:
 
-<img width="1918" height="1008" alt="Docker_rabbit_45" src="https://github.com/user-attachments/assets/b2c4a637-61f3-4767-8d15-8862c60b71b3" />
+<img width="1918" height="500" alt="Docker_rabbit_45" src="https://github.com/user-attachments/assets/b2c4a637-61f3-4767-8d15-8862c60b71b3" />
 
-<img width="1918" height="567" alt="Docker_rabbit_46" src="https://github.com/user-attachments/assets/3cbe231a-e2cc-4143-886d-466aa8b96b9f" />
+<img width="1918" height="450" alt="Docker_rabbit_46" src="https://github.com/user-attachments/assets/3cbe231a-e2cc-4143-886d-466aa8b96b9f" />
 
-
+# Kafka Server
 
 
  
