@@ -196,7 +196,57 @@ Hacemos las pruebas hechas antes con previa configuración de nuevo de Keycloat 
 
 # Kafka Server
 
+Vamos a la pagina de Kafka y buscamos el comando para bajar la imagen:
 
+<img width="1918" height="500" alt="kafka47" src="https://github.com/user-attachments/assets/9276ea2b-84c4-4580-b42b-4a0dae29e1b0" />
+
+<img width="1033" height="500" alt="kafka 48" src="https://github.com/user-attachments/assets/5c25ab2c-78ea-4190-b17b-22a6397c00a6" />
+
+Arrancamos el contenedor:
+
+<img width="833" height="206" alt="kafka 49" src="https://github.com/user-attachments/assets/023db850-b3fb-40d2-8191-25452e741de3" />
+
+<img width="1916" height="500" alt="kafka 50" src="https://github.com/user-attachments/assets/960e16d8-d610-4e5a-910d-18e199af52d5" />
+
+Veremos que esta imagen ha arrancado con la ayuda de **kraft** que es el reemplazo de Zookeeper:
+
+<img width="1918" height="500" alt="kafka 51" src="https://github.com/user-attachments/assets/507ef692-6887-433a-ae32-669561aa019e" />
+
+En Intellij instalamos el plugin **kafkalytic** que nos permitira ver el estado de Kafka:
+
+<img width="1602" height="500" alt="kafka 52" src="https://github.com/user-attachments/assets/6d53a063-bdb5-4ff7-b3db-0097f20f94a9" />
+
+Tanto en Accounts como en Message quitamos la dependencia hacia Rabbit MQ y colocamos la de Kafka:
+
+<img width="1416" height="382" alt="kafka 53" src="https://github.com/user-attachments/assets/7a10ccd2-2cc9-4061-ab14-34c5d4795433" />
+
+<img width="1410" height="500" alt="kafka 54" src="https://github.com/user-attachments/assets/061a05a1-fbae-4a52-b304-e057d9917a59" />
+
+De igual maneran en los arrchivos **application.yml** de ambos microservicios quitamos la propiedad de conexion hacia Rabbit MQ y colocamos la de Kafka aprovechando que hace parte de Spring Cloud Stream:
+
+<img width="1918" height="500" alt="kafka 55" src="https://github.com/user-attachments/assets/bac21e42-f0fb-40af-8dc9-e27bd0fad180" />
+
+Probamos en Intellij la conexion hacia Kafka y es exitosa:
+
+<img width="1908" height="500" alt="kafka 56" src="https://github.com/user-attachments/assets/39d29a30-5d8a-44e9-89c5-dcf868de42d3" />
+
+Veremos los consumers y los topics creados:
+
+<img width="1908" height="500" alt="kafka 57" src="https://github.com/user-attachments/assets/8f6b48dd-48ec-4856-8a58-02817e99d5a5" />
+
+Iniciamos el servicio de Message en modo Debug con un breakpoint en el log como lo hemos hecho antes:
+
+<img width="1918" height="500" alt="kafka 59" src="https://github.com/user-attachments/assets/938e0d3a-a49a-439c-a4d5-0beebcbc9c08" />
+
+Si hacemos de nuevo la prueba desde Postman para Accounts y vamos haciendo el debug en Message, veremos que el mensaje llega:
+
+<img width="1918" height="411" alt="kafka 60" src="https://github.com/user-attachments/assets/d39b6832-681f-4cc1-9477-378a300e7b76" />
+
+Y validamos en la base de datos que el campo booleano es True:
+
+<img width="1918" height="500" alt="kafka 61" src="https://github.com/user-attachments/assets/53071fb3-1817-4852-bdba-e2492e623730" />
+
+ 
  
 
 
