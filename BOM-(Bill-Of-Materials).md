@@ -120,7 +120,7 @@ Todo funciona OK, salvo el servicio Accounts que arroja el siguiente error y por
 
 Para arreglar este problema, en el servicio Accounts agregamos el parametro entre comillas para la anotacion @RequestParam de las interfaces de Feign:
 
-<img width="1918" height=500" alt="imagen" src="https://github.com/user-attachments/assets/4f795843-9634-40df-bf37-0971e432ea48" />
+<img width="1918" height="500" alt="imagen" src="https://github.com/user-attachments/assets/0193f5e0-24e9-4f18-a10f-3c79754a811b" />
 
 Volvemos a ejecutar y esta vez funciona correctamente.
 
