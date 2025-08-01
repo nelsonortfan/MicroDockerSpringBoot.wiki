@@ -47,5 +47,22 @@ En las <dependencies> de Accounts, lo que hacemos es cambiar la version explicit
 
 <img width="1262" height="932" alt="imagen" src="https://github.com/user-attachments/assets/32183855-5108-480f-8b36-017049615777" />
 
+Borramos del pom.xml de Accounts la configuración de <dependencyManagement> ya que la heredara de BOM. Finalmente modificamos la versión del **tag** de la imagen usando las propiedades del BOM:
 
+<img width="1275" height="927" alt="imagen" src="https://github.com/user-attachments/assets/56a61e97-a375-4712-b80e-ebc8216e518d" />
 
+Repetir el mismo proceso que hicimos para Accounts para el resto de los microservicios.
+
+Se recargan todos los proyectos con Maven. Procedemos a construir la imagen del servicio Config Server para ver que funciona todo correctamente y que no afecta el uso de BOM:
+
+<img width="1862" height="500" alt="imagen 1" src="https://github.com/user-attachments/assets/5fd7cbe7-e863-46cb-9ce0-bb39d8526c4a" />
+
+En Docker vemos la imagen creada exitosamente:
+
+<img width="1918" height="500" alt="imagen 2" src="https://github.com/user-attachments/assets/9027886a-527d-45da-9f51-e52c60d0eb44" />
+
+La ejecutamos:
+
+<img width="1855" height="500" alt="imagen 3" src="https://github.com/user-attachments/assets/f7ba9546-6359-418e-8812-823d641f91a0" />
+
+Si se desea, en cada microservicio se puede colocar la versión explicita que queramos para que no herede de la definida en BOM.
