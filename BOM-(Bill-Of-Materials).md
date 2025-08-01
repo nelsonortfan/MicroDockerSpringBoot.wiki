@@ -6,4 +6,15 @@
 
 # BOM
 
-Es un Edge Server, el cual sirve para que los clientes tengan un único punto de acceso a los microservicios. Este punto único puede usarse para controlar la seguridad de acceso a los microservicios, tener un servicio de Logging de los eventos que suceden centralizado y también para el control de rutas.
+Esta opción se usa para administrar desde un archivo pom.xml centralizado todas las propiedades y versiones de las dependencias que son comunes entre todos los microservicios, así como los plugins y Tags usados para crear las imágenes Docker. Reduce el esfuerzo de actualizaciones y adicional evita conflictos de versiones entre microservicios.
+
+Para su uso, creamos un proyecto desde la pagina de Spring Boot con las siguientes características pero sin ninguna dependencia a usar:
+
+* **Name:** eazy-bom
+* **Language:** Java
+* **Group:** com.eazybytes
+* **Type:** Maven
+* **Artifact:** eazy-bom
+* **Package Name:** com.eazybytes.eazybom
+* **Java:** 21
+* **Packaging:** jar
