@@ -39,6 +39,13 @@ En la opción de **<dependencies>** dejamos una dependencia que sea transversal 
 
 <img width="900" height="300" alt="imagen" src="https://github.com/user-attachments/assets/95973445-89d6-427f-910c-3f8d70980f8a" />
 
+Abrimos ahora el archivo pom.xml de Accounts y modificamos la etiqueta **<parent>** para que quede de la siguiente manera, colocando como versión la misma que tiene el proyecto BOM:
+
+<img width="1262" height="488" alt="imagen" src="https://github.com/user-attachments/assets/c6156eff-35f3-4685-a8df-e7d017485e1d" />
+
+En las <dependencies> de Accounts, lo que hacemos es cambiar la version explicita por la propiedad que nombramos en BOM:
+
+<img width="1262" height="932" alt="imagen" src="https://github.com/user-attachments/assets/32183855-5108-480f-8b36-017049615777" />
 
 
 
