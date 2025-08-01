@@ -27,17 +27,17 @@ Borramos la etiqueta **<Parent>** y su contenido y la reemplazamos por lo siguie
 
 Agregamos ahora en la propiedad **<properties>** los valores que serán comunes para los microservicios:
 
-<img width="1276" height="493" alt="imagen" src="https://github.com/user-attachments/assets/35e90780-f907-49d7-8e8f-769953082c6b" />
+<img width="1778" height="500" alt="imagen" src="https://github.com/user-attachments/assets/35e90780-f907-49d7-8e8f-769953082c6b" />
 
 La primera propiedad es un modulo que crearemos mas tarde para tener código común centralizado.
 
 Luego Agregamos la siguiente configuración de **<dependencyManagement>** donde colocamos todas las dependencias que usan los microservicios:
 
-<img width="1000" height="500" alt="imagen" src="https://github.com/user-attachments/assets/f26b6fa6-6620-4534-9931-9fc28b5b0476" />
+<img width="1200" height="700" alt="imagen" src="https://github.com/user-attachments/assets/f26b6fa6-6620-4534-9931-9fc28b5b0476" />
 
 En la opción de **<dependencies>** dejamos una dependencia que sea transversal a todos los microservicios, que es la de Spring test:
 
-<img width="1286" height="291" alt="imagen" src="https://github.com/user-attachments/assets/95973445-89d6-427f-910c-3f8d70980f8a" />
+<img width="900" height="300" alt="imagen" src="https://github.com/user-attachments/assets/95973445-89d6-427f-910c-3f8d70980f8a" />
 
 
 
