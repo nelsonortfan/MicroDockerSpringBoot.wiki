@@ -110,13 +110,20 @@ Construir la imagen de Accounts:
 
 Repetir el proceso para **Cards** y **Loans**.
 
-Creamos las imágenes y ejecutamos el docker compose. Todo funciona OK, salvo el servicio Accounts que arroja el siguiente error y por ende el servicio Gateway no puede iniciar:
+Creamos las imágenes y ejecutamos el docker compose:
+
+<img width="1918" height="511" alt="docker compose 15" src="https://github.com/user-attachments/assets/c8831681-3ba6-403d-9ff1-5b2b8dcb016d" />
+
+Todo funciona OK, salvo el servicio Accounts que arroja el siguiente error y por ende el servicio Gateway no puede iniciar:
 
 <img width="1918" height="500" alt="error feign client section 20" src="https://github.com/user-attachments/assets/f19424e0-131c-471b-822d-cde19b117d22" />
 
+Para arreglar este problema, en el servicio Accounts agregamos el parametro entre comillas para la anotacion @RequestParam de las interfaces de Feign:
 
+<img width="1918" height=500" alt="imagen" src="https://github.com/user-attachments/assets/4f795843-9634-40df-bf37-0971e432ea48" />
 
+Volvemos a ejecutar y esta vez funciona correctamente.
 
+**NOTA:** La prueba debe hacerse con todos los microservicios funcionando con la sincronizacion de Docker Compose. Si se trata de crear una imagen de Accounts aislada sin conexión a ConfigServer por la red interna de Docker definida en Docker Compose, no encontrara las propiedades y fallara al ejecutarse. Incluso si solo trata de ejecutarse localmente:
 
-
-
+<img width="1918" height="500" alt="final error" src="https://github.com/user-attachments/assets/270db93e-9e7c-485f-8c89-4032e369cadb" />
