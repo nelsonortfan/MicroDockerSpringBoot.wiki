@@ -12,4 +12,5 @@ Hola, en esta Wiki encontraras información relacionada a la aplicación, códig
 2. [Gateway Server](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Gateway-Server)
 2. [Microservicios con Seguridad usando Keycloak](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Keycloak-y-Gateway-con-Seguridad)
 2. [Spring Cloud Functions, Stream, Rabbit MQ y Kafka](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/Spring-Cloud-Functions,-Stream,-Rabbit-MQ-y-Kafka)
+2. [Bill Of Materiales](https://github.com/nelsonortfan/MicroDockerSpringBoot/wiki/BOM-(Bill-Of-Materials))
 
