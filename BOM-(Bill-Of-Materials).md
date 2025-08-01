@@ -67,3 +67,56 @@ Si se desea, en cada microservicio se puede colocar la versión explicita que qu
 # Shared Libraries
 
 Otro uso que se le da a BOM es tener código repetido centralizado como una librería común. En este caso tomaremos la clase ErrorResponseDto que se repite en los servicios Accounts, Cards y Loans. Para que esto sea posible, se usara un proyecto de Maven con varios módulos. 
+
+Creamos el siguiente proyecto en Spring Boot con las dependencias que necesita el código para trabajar:
+
+<img width="1857" height="500" alt="modulo 5" src="https://github.com/user-attachments/assets/3be1d40b-6776-412e-8762-c79b0a27938a" />
+
+Lo importamos a nuestro proyecto con los otros microservicios:
+
+<img width="738" height="691" alt="modulo 7" src="https://github.com/user-attachments/assets/742016b5-569d-4e71-81bc-13882eb182d3" />
+
+Lo movemos al proyecto Bom para que quede como un modulo:
+
+<img width="818" height="287" alt="modulo 8" src="https://github.com/user-attachments/assets/57abd927-06e5-42e7-a916-37d99dfcb5f0" />
+
+En el archivo pom.xml de eazy-bom, lo agregamos como un modulo de esta manera:
+
+<img width="1253" height="223" alt="imagen" src="https://github.com/user-attachments/assets/2d4bbdda-7240-454d-81c7-2e94483b35b4" />
+
+En el archivo pom.xml de commons, modificamos el parent para que quede de la siguiente forma:
+
+<img width="1865" height="500" alt="imagen" src="https://github.com/user-attachments/assets/a5d877a1-b594-4689-b420-76abb77e6528" />
+
+Eliminamos la clase principal de java y la clase principal de pruebas del proyecto de **commons**.
+
+De ese mismo archivo pom.xml retiramos todo lo de plugins y adicional agregamos una nueva dependencia que nos ayudar con lo requerido para la clase que vamos a pasar:
+
+<img width="1273" height="500" alt="imagen" src="https://github.com/user-attachments/assets/56d0eabb-c434-457b-8a69-1060c4dadc15" />
+
+Creamos un nuevo paquete dto y pegamos la clase ErrorResponseDto que queremos dejar centralizada:
+
+<img width="1512" height="500" alt="imagen" src="https://github.com/user-attachments/assets/94ac3d8b-9954-41f3-ab30-0eb839afe103" />
+
+Abrimos el archivo pom.xml de **Accounts** e importamos esta nueva librería en las dependencias:
+
+<img width="1918" height="500" alt="modulo con Accounts 9" src="https://github.com/user-attachments/assets/10231734-5ed5-4c2e-a424-fc3910d44cd2" />
+
+Borramos la clase ErrorResponseDto de Accounts y hacemos las importaciones desde la libreria common en los Controllers y GlobalException donde es requerido:
+
+Construir la imagen de Accounts:
+
+<img width="1917" height="500" alt="imagen docker cards ok 12 " src="https://github.com/user-attachments/assets/2d322da7-420d-4429-8260-61437626070a" />
+
+Repetir el proceso para **Cards** y **Loans**.
+
+Creamos las imágenes y ejecutamos el docker compose. Todo funciona OK, salvo el servicio Accounts que arroja el siguiente error y por ende el servicio Gateway no puede iniciar:
+
+<img width="1918" height="500" alt="error feign client section 20" src="https://github.com/user-attachments/assets/f19424e0-131c-471b-822d-cde19b117d22" />
+
+
+
+
+
+
+
