@@ -1,8 +1,5 @@
 - [BOM](#BOM)
-- [Uso de Spring Cloud Gateway en proyectos](#Uso-de-Spring-Cloud-Gateway-en-proyectos)
-- [Arquitectura Gateway Server](#Arquitectura-Gateway-Server)
-- [Modificación de rutas](#Modificación-de-rutas)
-- [Contenerización de los servicios](#Contenerización-de-los-servicios)
+- [Shared Libraries](#Shared-Libraries)
 
 # BOM
 
@@ -66,3 +63,7 @@ La ejecutamos:
 <img width="1855" height="500" alt="imagen 3" src="https://github.com/user-attachments/assets/f7ba9546-6359-418e-8812-823d641f91a0" />
 
 Si se desea, en cada microservicio se puede colocar la versión explicita que queramos para que no herede de la definida en BOM.
+
+# Shared Libraries
+
+Otro uso que se le da a BOM es tener código repetido centralizado como una librería común. En este caso tomaremos la clase ErrorResponseDto que se repite en los servicios Accounts, Cards y Loans. Para que esto sea posible, se usara un proyecto de Maven con varios módulos. 
