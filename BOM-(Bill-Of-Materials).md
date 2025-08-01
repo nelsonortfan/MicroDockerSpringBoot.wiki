@@ -18,3 +18,27 @@ Para su uso, creamos un proyecto desde la pagina de Spring Boot con las siguient
 * **Package Name:** com.eazybytes.eazybom
 * **Java:** 21
 * **Packaging:** jar
+
+Una vez creado, eliminamos el folder **src** con todo su contenido ya que no vamos a tener ninguna codificación para este modulo. 
+
+Borramos la etiqueta **<Parent>** y su contenido y la reemplazamos por lo siguiente:
+
+<img width="1778" height="500" alt="imagen" src="https://github.com/user-attachments/assets/a7caf037-ad93-4fa3-a85f-56a5a945f6b2" />
+
+Agregamos ahora en la propiedad **<properties>** los valores que serán comunes para los microservicios:
+
+<img width="1276" height="493" alt="imagen" src="https://github.com/user-attachments/assets/35e90780-f907-49d7-8e8f-769953082c6b" />
+
+La primera propiedad es un modulo que crearemos mas tarde para tener código común centralizado.
+
+Luego Agregamos la siguiente configuración de **<dependencyManagement>** donde colocamos todas las dependencias que usan los microservicios:
+
+<img width="1000" height="500" alt="imagen" src="https://github.com/user-attachments/assets/f26b6fa6-6620-4534-9931-9fc28b5b0476" />
+
+En la opción de **<dependencies>** dejamos una dependencia que sea transversal a todos los microservicios, que es la de Spring test:
+
+<img width="1286" height="291" alt="imagen" src="https://github.com/user-attachments/assets/95973445-89d6-427f-910c-3f8d70980f8a" />
+
+
+
+
