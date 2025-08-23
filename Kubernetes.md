@@ -20,3 +20,21 @@ Para validar la instalación, ejecutamos los siguientes comandos y deben ser exi
 * `kubectl get nodes`
 
 <img width="1482" height="506" alt="K8s 5" src="https://github.com/user-attachments/assets/0cec681a-acb1-4493-a9a1-61801e6290dd" />
+
+# Instalación Helm
+
+Necesitaremos tener instalado Helm para más adelante administrar los paquetes que ayuden a distribuir los archivos Manifest de manera rápida. Para ello antes de instalar Helm, instalamos Chocolatey:
+
+<img width="1918" height="600" alt="Instalacion Chocolatey 6" src="https://github.com/user-attachments/assets/f8b0305b-8a1e-44f0-87c7-dd853ada8444" />
+
+Procedemos a instalar Helm con el comando `choco install kubernetes-helm`:
+
+<img width="1918" height="600" alt="instalacion Helm 7" src="https://github.com/user-attachments/assets/3090eee8-64b4-49e8-bc7d-9847ed4c397f" />
+
+Validamos que se reconozca el comando helm mirando su versión:
+
+<img width="1401" height="302" alt="verificacion helm 8" src="https://github.com/user-attachments/assets/2a30d750-b993-4999-9269-b07126e962ed" />
+
+
+
+
