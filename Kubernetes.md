@@ -60,6 +60,65 @@ Aquí veremos que se nos pide un **Token**:
 
 <img width="1918" height="600" alt="acceso https UI 13" src="https://github.com/user-attachments/assets/8b0cc200-1375-4dcb-852d-d923774d4466" />
 
+Sin embargo, antes de obtener el token, debemos crear un usuario. Podemos basarnos en la documentacion de K8s que nos llevara a un repo para ver los pasos a ejecutar (https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/):
+
+<img width="1918" height="600" alt="crear Usuario 14" src="https://github.com/user-attachments/assets/cb27e65d-02b7-4437-83e8-680226e08e9c" />
+
+De acuerdo con el repositorio debemos crear un archivo .yaml copiando la configuracion del usuario a crear:
+
+<img width="1918" height="600" alt="crear Usuario 15" src="https://github.com/user-attachments/assets/a7fa7f67-35e9-4bb0-a35e-40b3d6755f92" />
+
+Creamos nuestro archivo:
+
+<img width="1036" height="530" alt="archivo yaml crear usuario y roles 16" src="https://github.com/user-attachments/assets/cffd2be9-9aa8-48f5-a2a1-e0db786e1c42" />
+
+Desde la ventana de comandos ejecutamos el comando:
+
+`kubectl apply -f dashboard-adminuser.yaml`
+
+<img width="1226" height="265" alt="ejecucion archivo yaml crear usuario 17" src="https://github.com/user-attachments/assets/b5b9ca2e-f418-4797-913c-53722475ca48" />
+
+Ahora ejecutaremos el comando `kubectl -n kubernetes-dashboard create token admin-user` donde el -n hace referencia al namespace, en este caso el que tenemos default:
+
+<img width="1918" height="608" alt="crear token user 18" src="https://github.com/user-attachments/assets/d6160722-4346-4cc5-bb8f-a586932be93f" />
+
+Obtenemos el token al ejecutar el comando:
+
+<img width="1917" height="367" alt="token usuario 19" src="https://github.com/user-attachments/assets/bb5f71fa-c92d-472b-b4c5-54be9a31f926" />
+
+Pegamos ese token en el navegador y podremos acceder a la UI de K8s:
+
+<img width="1918" height="600" alt="ingreso con token A 20" src="https://github.com/user-attachments/assets/9e4059e9-a067-40fa-bcfd-e9c314c39bda" />
+
+<img width="1918" height="600" alt="ingreso con token B 21" src="https://github.com/user-attachments/assets/2848741a-76be-4872-aed1-a85e3432d3f3" />
+
+Si vemos en el Mapeo de Rol de Cluster veremos nuestro usuario creado. Si hacemos click en el veremos los detalles:
+
+<img width="1918" height="600" alt="detalles cuenta user 21" src="https://github.com/user-attachments/assets/a6d8fd87-b167-4625-878c-6382693bb668" />
+
+<img width="1918" height="600" alt="detalles cuenta user 22" src="https://github.com/user-attachments/assets/b8b740a6-1daa-46c1-a739-f9baea9f365c" />
+
+Sin embargo, el problema es que para cada inicio de sesión tocaría generar un token y esto no es algo practico. Razón por la cual al ver la documentación vemos que podemos crear uno como un Secret que podamos usar indefinidamente:
+
+<img width="1918" height="600" alt="secreto usuario 23" src="https://github.com/user-attachments/assets/c387ad24-4670-40e3-8143-6f1cfff46994" />
+
+Creamos nuestro archivo secret.yaml con esta configuración:
+
+<img width="688" height="222" alt="secreto usuario 24" src="https://github.com/user-attachments/assets/2798465a-3ffe-4b06-8a0a-3600f7dc0003" />
+
+Enviamos esta configuración hacia K8s:
+
+<img width="1085" height="260" alt="secreto usuario 25" src="https://github.com/user-attachments/assets/5f7e7c66-452b-4108-87e5-2336655a3a75" />
+
+Para ver el token, ejecutamos el comando que mostraba la documentación. Sin embargo, toca desde la terminal de Git Bash ya que tiene comandos linux y reconoce el comando base64, caso que en Windows no esta:
+
+<img width="1918" height="315" alt="obtener token usando terminal linux 26" src="https://github.com/user-attachments/assets/bf76e239-0334-41eb-9109-4a39223c36c4" />
+
+Guardamos este token y es el que de ahora en adelante usaremos para ingresar. Algo interesante es que al ser un secret no se vera su valor en la UI de K8s.
+
+
+
+
 
 
 
