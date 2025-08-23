@@ -33,7 +33,36 @@ Procedemos a instalar Helm con el comando `choco install kubernetes-helm`:
 
 Validamos que se reconozca el comando helm mirando su versión:
 
-<img width="1401" height="302" alt="verificacion helm 8" src="https://github.com/user-attachments/assets/2a30d750-b993-4999-9269-b07126e962ed" />
+<img width="1401" height="350" alt="verificacion helm 8" src="https://github.com/user-attachments/assets/2a30d750-b993-4999-9269-b07126e962ed" />
+
+# Configuración UI de K8s
+
+Para configurar la UI de K8s, debemos ir al siguiente repositorio (https://github.com/kubernetes/dashboard) y ejecutar los comandos que se muestran a continuación:
+
+* `helm repo add kubernetes-dashboard https://kubernetes.github.io/dashboard/`
+* `helm upgrade --install kubernetes-dashboard kubernetes-dashboard/kubernetes-dashboard --create-namespace --namespace kubernetes-dashboard`
+
+<img width="1365" height="581" alt="repo UI for k8s 9" src="https://github.com/user-attachments/assets/8eb5a14e-920a-4acf-a406-653375ee886b" />
+
+<img width="1918" height="600" alt="instalacion UI k8s comandos repo 10" src="https://github.com/user-attachments/assets/0e6f7329-488e-4f02-ae56-01180e541043" />
+
+Ejecutamos el siguiente comando para iniciar la consola según los resultados obtenidos:
+
+`kubectl -n kubernetes-dashboard port-forward svc/kubernetes-dashboard-kong-proxy 8443:443`
+
+<img width="1487" height="291" alt="Inicio UI 11" src="https://github.com/user-attachments/assets/19f0663b-4891-4d7d-8e1d-b22f2ba56ac6" />
+
+Accedemos a la url a través del navegador, le damos continuar con la configuración ya que este error es por el puerto Https:
+
+<img width="1918" height="600" alt="acceso https UI 12" src="https://github.com/user-attachments/assets/23a59f64-bf56-4b8c-8bbd-c7d069d9a43d" />
+
+Aquí veremos que se nos pide un **Token**:
+
+<img width="1918" height="600" alt="acceso https UI 13" src="https://github.com/user-attachments/assets/8b0cc200-1375-4dcb-852d-d923774d4466" />
+
+
+
+
 
 
 
