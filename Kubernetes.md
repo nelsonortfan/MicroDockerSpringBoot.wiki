@@ -12,3 +12,11 @@ Esperamos hasta que ya se este ejecutando:
 
 <img width="1918" height="600" alt="K8s 4" src="https://github.com/user-attachments/assets/d6653e35-7483-4d62-99bf-2e316a92cbe4" />
 
+Para validar la instalación, ejecutamos los siguientes comandos y deben ser exitosos:
+
+* `kubectl config get-contexts`
+* `kubectl get-clusters`
+* `kubectl use-context docker-desktop`
+* `kubectl get nodes`
+
+<img width="1482" height="506" alt="K8s 5" src="https://github.com/user-attachments/assets/0cec681a-acb1-4493-a9a1-61801e6290dd" />
