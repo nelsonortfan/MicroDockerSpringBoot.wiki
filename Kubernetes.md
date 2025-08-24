@@ -166,7 +166,7 @@ Creamos el resto de los archivos que estarán en el repositorio y el orden en qu
 
 Creamos el contenido del archivo de Keycloak y lo desplegamos:
 
-<img width="640" height="600" alt="servicio keycloack 13" src="https://github.com/user-attachments/assets/87a4322e-623a-4bac-8fc6-932ead925de0" />
+<img width="500" height="700" alt="servicio keycloack 13" src="https://github.com/user-attachments/assets/87a4322e-623a-4bac-8fc6-932ead925de0" />
 
 <img width="1292" height="265" alt="Despliegue Keycloack 14" src="https://github.com/user-attachments/assets/950a29c1-111b-4c8d-861b-5d5eae47a8cb" />
 
@@ -176,7 +176,7 @@ Vemos en los logs de UI de K8s que haya iniciado:
 
 Hacemos lo mismo para Eureka:
 
-<img width="562" height="600" alt="eureka archivo 16" src="https://github.com/user-attachments/assets/679052bd-0922-4040-a12d-366d220a4ce5" />
+<img width="500" height="700" alt="eureka archivo 16" src="https://github.com/user-attachments/assets/679052bd-0922-4040-a12d-366d220a4ce5" />
 
 <img width="1326" height="265" alt="despliegue eureka 17" src="https://github.com/user-attachments/assets/92b51dae-1888-43a8-8cf1-64c104f556d3" />
 
@@ -188,7 +188,7 @@ Validamos que Eureka este funcionando:
 
 Ahora hacemos lo mismo con el servicio Accounts:
 
-<img width="673" height="500" alt="Accounts archivo 20" src="https://github.com/user-attachments/assets/8fe4c595-bc6a-4dc3-84c5-14e5534658a6" />
+<img width="500" height="700" alt="Accounts archivo 20" src="https://github.com/user-attachments/assets/8fe4c595-bc6a-4dc3-84c5-14e5534658a6" />
 
 <img width="1277" height="287" alt="despliegue Accounts 21" src="https://github.com/user-attachments/assets/beae9afe-2b01-4a90-bb70-d05602c7be31" />
 
@@ -200,9 +200,9 @@ Vemos que se comunica en Eureka:
 
 Ahora configuramos los archivos de Cards y Loans y los desplegamos:
 
-<img width="722" height="500" alt="archivo loans 24" src="https://github.com/user-attachments/assets/db98f300-9d09-45b5-b198-6ea284337baf" />
+<img width="500" height="700" alt="archivo loans 24" src="https://github.com/user-attachments/assets/db98f300-9d09-45b5-b198-6ea284337baf" />
 
-<img width="677" height="500" alt="archivo cards 25" src="https://github.com/user-attachments/assets/da809540-f209-40ce-ba70-4843fb81cf7d" />
+<img width="500" height="700" alt="archivo cards 25" src="https://github.com/user-attachments/assets/da809540-f209-40ce-ba70-4843fb81cf7d" />
 
 <img width="1252" height="327" alt="Despliegue cards y loans 27" src="https://github.com/user-attachments/assets/35f73d33-1b5f-4117-95a4-aa2f41a418b7" />
 
