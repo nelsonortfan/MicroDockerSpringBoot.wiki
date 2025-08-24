@@ -1,3 +1,9 @@
+- [Instalación y Configuración Kubernetes usando Docker Desktop](#Instalación-y-Configuración-Kubernetes-usando-Docker-Desktop)
+- [Instalación Helm](#Instalación-Helm)
+- [Configuración UI de K8s](#Configuración-UI-de-K8s)
+- [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
+
+
 # Instalación y Configuración Kubernetes usando Docker Desktop
 
 Comenzamos abriendo Docker Desktop y vamos a la opción de Settings, elegimos posteriormente Kubernetes (K8s) y lo habilitamos dando click en Apply & Restart. Veremos que se habilita la cinta de Kubernetes en la parte inferior izquierda: 
@@ -245,7 +251,6 @@ Desde la ventana de comandos veremos todos los recursos que tenemos en K8s:
 Configuramos Keycloak y hacemos los tests desde Postman donde vemos que son satisfactorios:
 
 <img width="1500" height="700" alt="Postman test 37" src="https://github.com/user-attachments/assets/dc77036d-406c-4d0e-8e33-efc8c26ddb91" />
-
 
 <img width="1500" height="700" alt="Postman test 38 OK" src="https://github.com/user-attachments/assets/2d9520d8-c2b4-4bd5-89f6-06caea551b5c" />
 
