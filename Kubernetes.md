@@ -116,8 +116,49 @@ Para ver el token, ejecutamos el comando que mostraba la documentación. Sin emb
 
 Guardamos este token y es el que de ahora en adelante usaremos para ingresar. Algo interesante es que al ser un secret no se vera su valor en la UI de K8s.
 
+# Despliegue de los Microservicios
 
+Antes de realizar la configuración y despliegue de los microservicios revisamos los deployments existentes, en este caso solo veremos que tenemos 1 por default:
 
+<img width="902" height="400" alt="validacion 1" src="https://github.com/user-attachments/assets/7f460137-1b16-413e-8315-c131bfed33e6" />
+
+Creamos el siguiente archivo .yml para configurar el deployment y el service para el servicio de configserver:
+
+<img width="681" height="742" alt="configserver archivo yml 1B" src="https://github.com/user-attachments/assets/f495ef41-c149-4832-a04a-d3e1ea1e68d7" />
+
+Procedemos a hacer el despliegue de este archivo y vemos el deployment, el replicaset y el service:
+
+<img width="1317" height="670" alt="despliegue y validacion post 2" src="https://github.com/user-attachments/assets/c8a213ad-22c1-4d55-932d-0337aad1b754" />
+
+Vemos el despliegue en la UI de K8s:
+
+<img width="1918" height="681" alt="deployment en UI 3" src="https://github.com/user-attachments/assets/69e2f832-f12e-4b25-b780-9b784ac65212" />
+
+Vemos también el Pod en la UI:
+
+<img width="1918" height="595" alt="Pod en UI 4" src="https://github.com/user-attachments/assets/d0ae5269-162c-41d2-a616-0d398cd4bd1e" />
+
+Hacemos click en el pod y vemos los logs:
+
+<img width="1912" height="820" alt="pod los 5" src="https://github.com/user-attachments/assets/f5132216-599d-471e-ba72-abe41e02cc00" />
+
+<img width="1907" height="920" alt="pod logs UI 6" src="https://github.com/user-attachments/assets/c96b51fa-2304-4ae0-a5fe-f6a0a79644fd" />
+
+Validamos que el despliegue este funcionando accediendo a la url de ConfigServer para ver las propiedades de Accounts y el ambiente PRD:
+
+<img width="1176" height="807" alt="validar servicio desplegado url 7" src="https://github.com/user-attachments/assets/c3941547-034b-4de2-93ff-b74848300f0b" />
+
+Para poder desplegar valores que se usan en variables en varios archivos, construimos un archivo configmap:
+
+<img width="1465" height="431" alt="archivo configmap 8" src="https://github.com/user-attachments/assets/4351dd84-99df-4ef2-ad9e-e047779567be" />
+
+Lo desplegamos y lo vemos en la UI de K8s:
+
+<img width="1272" height="247" alt="despliegue configmap 9" src="https://github.com/user-attachments/assets/576d5436-44bc-4ded-85db-818d60777077" />
+
+<img width="1895" height="616" alt="configmap en UI 10" src="https://github.com/user-attachments/assets/0f85c848-25bf-4184-ba55-0ac5800d7acd" />
+
+<img width="1918" height="938" alt="configmap UI detalles 11" src="https://github.com/user-attachments/assets/fc38dd20-0cb2-4d35-8788-bb2815345d32" />
 
 
 
