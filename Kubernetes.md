@@ -216,7 +216,31 @@ Vemos que se vean reflejados en Eureka Server:
 
 <img width="1918" height="600" alt="eureka 29" src="https://github.com/user-attachments/assets/60556028-ca24-4ec8-bd06-0f69399fc605" />
 
+Ahora configuramos el archivo para el servicio Gateway server, desplegamos y vemos los logs:
 
+<img width="500" height="700" alt="gateway archivo 30" src="https://github.com/user-attachments/assets/f5e7b9a2-bd5e-4571-bc80-1597e612ba8e" />
+
+<img width="1266" height="225" alt="despliegue gateway 31" src="https://github.com/user-attachments/assets/4b622cf5-a355-41d0-a251-2a4076798b8c" />
+
+<img width="1911" height="600" alt="logs gatewayserver k8s UI 32" src="https://github.com/user-attachments/assets/4e2db550-84ea-4e9c-a2b5-4253b4bfe2ee" />
+
+Finalmente podemos ver todos los pods hechos en la UI de K8s:
+
+<img width="1918" height="600" alt="pods K8 33" src="https://github.com/user-attachments/assets/b90639bb-64b3-4abe-b5c9-b346f63db275" />
+
+Y también los deployments:
+
+<img width="1918" height="600" alt="deployments UI K8s 34" src="https://github.com/user-attachments/assets/a978af6e-0504-422f-b282-8b31a0dbef4d" />
+
+Al igual que los replicaset y los services:
+
+<img width="1918" height="600" alt="replicaset UI K8s 35" src="https://github.com/user-attachments/assets/be5a52c5-44e1-4cdb-8b13-1b6c96835f6f" />
+
+<img width="1918" height="600" alt="services Ui K8s 36" src="https://github.com/user-attachments/assets/76dd9f53-527e-4c60-a48e-85ae02711b39" />
+
+Desde la ventana de comandos veremos todos los recursos que tenemos en K8s:
+
+<img width="1257" height="600" alt="Resumen kubectl comando 37" src="https://github.com/user-attachments/assets/3a5e1ab7-f756-492a-9a21-277fcadd936a" />
 
 
 
