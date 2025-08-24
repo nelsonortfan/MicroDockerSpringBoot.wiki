@@ -132,37 +132,37 @@ Procedemos a hacer el despliegue de este archivo y vemos el deployment, el repli
 
 Vemos el despliegue en la UI de K8s:
 
-<img width="1918" height="600" alt="deployment en UI 3" src="https://github.com/user-attachments/assets/69e2f832-f12e-4b25-b780-9b784ac65212" />
+<img width="1500" height="700" alt="deployment en UI 3" src="https://github.com/user-attachments/assets/69e2f832-f12e-4b25-b780-9b784ac65212" />
 
 Vemos también el Pod en la UI:
 
-<img width="1918" height="595" alt="Pod en UI 4" src="https://github.com/user-attachments/assets/d0ae5269-162c-41d2-a616-0d398cd4bd1e" />
+<img width="1500" height="700" alt="Pod en UI 4" src="https://github.com/user-attachments/assets/d0ae5269-162c-41d2-a616-0d398cd4bd1e" />
 
 Hacemos click en el pod y vemos los logs:
 
-<img width="1912" height="600" alt="pod los 5" src="https://github.com/user-attachments/assets/f5132216-599d-471e-ba72-abe41e02cc00" />
+<img width="1500" height="700" alt="pod los 5" src="https://github.com/user-attachments/assets/f5132216-599d-471e-ba72-abe41e02cc00" />
 
-<img width="1907" height="600" alt="pod logs UI 6" src="https://github.com/user-attachments/assets/c96b51fa-2304-4ae0-a5fe-f6a0a79644fd" />
+<img width="1500" height="700" alt="pod logs UI 6" src="https://github.com/user-attachments/assets/c96b51fa-2304-4ae0-a5fe-f6a0a79644fd" />
 
 Validamos que el despliegue este funcionando accediendo a la url de ConfigServer para ver las propiedades de Accounts y el ambiente PRD:
 
-<img width="1176" height="600" alt="validar servicio desplegado url 7" src="https://github.com/user-attachments/assets/c3941547-034b-4de2-93ff-b74848300f0b" />
+<img width="1500" height="700" alt="validar servicio desplegado url 7" src="https://github.com/user-attachments/assets/c3941547-034b-4de2-93ff-b74848300f0b" />
 
 Para poder desplegar valores que se usan en variables en varios archivos, construimos un archivo configmap:
 
-<img width="1465" height="431" alt="archivo configmap 8" src="https://github.com/user-attachments/assets/4351dd84-99df-4ef2-ad9e-e047779567be" />
+<img width="1500" height="700" alt="archivo configmap 8" src="https://github.com/user-attachments/assets/4351dd84-99df-4ef2-ad9e-e047779567be" />
 
 Lo desplegamos y lo vemos en la UI de K8s:
 
 <img width="1272" height="247" alt="despliegue configmap 9" src="https://github.com/user-attachments/assets/576d5436-44bc-4ded-85db-818d60777077" />
 
-<img width="1895" height="616" alt="configmap en UI 10" src="https://github.com/user-attachments/assets/0f85c848-25bf-4184-ba55-0ac5800d7acd" />
+<img width="1500" height="700" alt="configmap en UI 10" src="https://github.com/user-attachments/assets/0f85c848-25bf-4184-ba55-0ac5800d7acd" />
 
-<img width="1918" height="600" alt="configmap UI detalles 11" src="https://github.com/user-attachments/assets/fc38dd20-0cb2-4d35-8788-bb2815345d32" />
+<img width="1500" height="700" alt="configmap UI detalles 11" src="https://github.com/user-attachments/assets/fc38dd20-0cb2-4d35-8788-bb2815345d32" />
 
 Creamos el resto de los archivos que estarán en el repositorio y el orden en que deben ser desplegados:
 
-<img width="1315" height="527" alt="servicios a desplegar en orden 12" src="https://github.com/user-attachments/assets/6606ebc7-b20a-409b-ac20-625555759ab9" />
+<img width="1500" height="700" alt="servicios a desplegar en orden 12" src="https://github.com/user-attachments/assets/6606ebc7-b20a-409b-ac20-625555759ab9" />
 
 Creamos el contenido del archivo de Keycloak y lo desplegamos:
 
@@ -172,7 +172,7 @@ Creamos el contenido del archivo de Keycloak y lo desplegamos:
 
 Vemos en los logs de UI de K8s que haya iniciado:
 
-<img width="1918" height="600" alt="keycloack K8s UI deployment 15" src="https://github.com/user-attachments/assets/c8730331-40de-410e-a723-f49c535da8d7" />
+<img width="1500" height="700" alt="keycloack K8s UI deployment 15" src="https://github.com/user-attachments/assets/c8730331-40de-410e-a723-f49c535da8d7" />
 
 Hacemos lo mismo para Eureka:
 
@@ -180,11 +180,11 @@ Hacemos lo mismo para Eureka:
 
 <img width="1326" height="265" alt="despliegue eureka 17" src="https://github.com/user-attachments/assets/92b51dae-1888-43a8-8cf1-64c104f556d3" />
 
-<img width="1918" height="600" alt="Logs Eureka K8s UI 18" src="https://github.com/user-attachments/assets/d7b63e30-c583-4c72-b21e-c544c62a3e8e" />
+<img width="1500" height="700" alt="Logs Eureka K8s UI 18" src="https://github.com/user-attachments/assets/d7b63e30-c583-4c72-b21e-c544c62a3e8e" />
 
 Validamos que Eureka este funcionando:
 
-<img width="1912" height="600" alt="Eureka Server run 19" src="https://github.com/user-attachments/assets/c501e2ed-f40a-4ee7-9e93-528b77567504" />
+<img width="1500" height="700" alt="Eureka Server run 19" src="https://github.com/user-attachments/assets/c501e2ed-f40a-4ee7-9e93-528b77567504" />
 
 Ahora hacemos lo mismo con el servicio Accounts:
 
@@ -192,11 +192,11 @@ Ahora hacemos lo mismo con el servicio Accounts:
 
 <img width="1277" height="287" alt="despliegue Accounts 21" src="https://github.com/user-attachments/assets/beae9afe-2b01-4a90-bb70-d05602c7be31" />
 
-<img width="1918" height="600" alt="logs accounts K8s UI 22" src="https://github.com/user-attachments/assets/d47ea3a0-b297-4112-b85c-ae69b3087883" />
+<img width="1500" height="700" alt="logs accounts K8s UI 22" src="https://github.com/user-attachments/assets/d47ea3a0-b297-4112-b85c-ae69b3087883" />
 
 Vemos que se comunica en Eureka:
 
-<img width="1918" height="600" alt="eureka con accounts 23" src="https://github.com/user-attachments/assets/e2e05b37-6460-4fec-aa1f-499c74ce607d" />
+<img width="1500" height="700" alt="eureka con accounts 23" src="https://github.com/user-attachments/assets/e2e05b37-6460-4fec-aa1f-499c74ce607d" />
 
 Ahora configuramos los archivos de Cards y Loans y los desplegamos:
 
@@ -208,13 +208,13 @@ Ahora configuramos los archivos de Cards y Loans y los desplegamos:
 
 Vemos los logs de Cards y Loans en UI de K8s:
 
-<img width="1918" height="600" alt="logs cards 27" src="https://github.com/user-attachments/assets/3f1e8c56-28ee-480e-86a6-6a62a3fcd248" />
+<img width="1500" height="700" alt="logs cards 27" src="https://github.com/user-attachments/assets/3f1e8c56-28ee-480e-86a6-6a62a3fcd248" />
 
-<img width="1918" height="600" alt="logs loan 28" src="https://github.com/user-attachments/assets/16671f95-6dfe-491e-bf9b-6a7f81cdd619" />
+<img width="1500" height="700" alt="logs loan 28" src="https://github.com/user-attachments/assets/16671f95-6dfe-491e-bf9b-6a7f81cdd619" />
 
 Vemos que se vean reflejados en Eureka Server:
 
-<img width="1918" height="600" alt="eureka 29" src="https://github.com/user-attachments/assets/60556028-ca24-4ec8-bd06-0f69399fc605" />
+<img width="1500" height="700" alt="eureka 29" src="https://github.com/user-attachments/assets/60556028-ca24-4ec8-bd06-0f69399fc605" />
 
 Ahora configuramos el archivo para el servicio Gateway server, desplegamos y vemos los logs:
 
@@ -222,31 +222,31 @@ Ahora configuramos el archivo para el servicio Gateway server, desplegamos y vem
 
 <img width="1266" height="225" alt="despliegue gateway 31" src="https://github.com/user-attachments/assets/4b622cf5-a355-41d0-a251-2a4076798b8c" />
 
-<img width="1911" height="600" alt="logs gatewayserver k8s UI 32" src="https://github.com/user-attachments/assets/4e2db550-84ea-4e9c-a2b5-4253b4bfe2ee" />
+<img width="1500" height="700" alt="logs gatewayserver k8s UI 32" src="https://github.com/user-attachments/assets/4e2db550-84ea-4e9c-a2b5-4253b4bfe2ee" />
 
 Finalmente podemos ver todos los pods hechos en la UI de K8s:
 
-<img width="1918" height="600" alt="pods K8 33" src="https://github.com/user-attachments/assets/b90639bb-64b3-4abe-b5c9-b346f63db275" />
+<img width="1500" height="700" alt="pods K8 33" src="https://github.com/user-attachments/assets/b90639bb-64b3-4abe-b5c9-b346f63db275" />
 
 Y también los deployments:
 
-<img width="1918" height="600" alt="deployments UI K8s 34" src="https://github.com/user-attachments/assets/a978af6e-0504-422f-b282-8b31a0dbef4d" />
+<img width="1500" height="700" alt="deployments UI K8s 34" src="https://github.com/user-attachments/assets/a978af6e-0504-422f-b282-8b31a0dbef4d" />
 
 Al igual que los replicaset y los services:
 
-<img width="1918" height="600" alt="replicaset UI K8s 35" src="https://github.com/user-attachments/assets/be5a52c5-44e1-4cdb-8b13-1b6c96835f6f" />
+<img width="1500" height="700" alt="replicaset UI K8s 35" src="https://github.com/user-attachments/assets/be5a52c5-44e1-4cdb-8b13-1b6c96835f6f" />
 
-<img width="1918" height="600" alt="services Ui K8s 36" src="https://github.com/user-attachments/assets/76dd9f53-527e-4c60-a48e-85ae02711b39" />
+<img width="1500" height="700" alt="services Ui K8s 36" src="https://github.com/user-attachments/assets/76dd9f53-527e-4c60-a48e-85ae02711b39" />
 
 Desde la ventana de comandos veremos todos los recursos que tenemos en K8s:
 
-<img width="1257" height="600" alt="Resumen kubectl comando 37" src="https://github.com/user-attachments/assets/3a5e1ab7-f756-492a-9a21-277fcadd936a" />
+<img width="1500" height="700" alt="Resumen kubectl comando 37" src="https://github.com/user-attachments/assets/3a5e1ab7-f756-492a-9a21-277fcadd936a" />
 
 Configuramos Keycloak y hacemos los tests desde Postman donde vemos que son satisfactorios:
 
-<img width="1866" height="600" alt="Postman test 37" src="https://github.com/user-attachments/assets/dc77036d-406c-4d0e-8e33-efc8c26ddb91" />
+<img width="1500" height="700" alt="Postman test 37" src="https://github.com/user-attachments/assets/dc77036d-406c-4d0e-8e33-efc8c26ddb91" />
 
 
-<img width="1850" height="600" alt="Postman test 38 OK" src="https://github.com/user-attachments/assets/2d9520d8-c2b4-4bd5-89f6-06caea551b5c" />
+<img width="1500" height="700" alt="Postman test 38 OK" src="https://github.com/user-attachments/assets/2d9520d8-c2b4-4bd5-89f6-06caea551b5c" />
 
 
