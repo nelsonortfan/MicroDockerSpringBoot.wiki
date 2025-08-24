@@ -242,5 +242,11 @@ Desde la ventana de comandos veremos todos los recursos que tenemos en K8s:
 
 <img width="1257" height="600" alt="Resumen kubectl comando 37" src="https://github.com/user-attachments/assets/3a5e1ab7-f756-492a-9a21-277fcadd936a" />
 
+Configuramos Keycloak y hacemos los tests desde Postman donde vemos que son satisfactorios:
+
+<img width="1866" height="600" alt="Postman test 37" src="https://github.com/user-attachments/assets/dc77036d-406c-4d0e-8e33-efc8c26ddb91" />
+
+
+<img width="1850" height="600" alt="Postman test 38 OK" src="https://github.com/user-attachments/assets/2d9520d8-c2b4-4bd5-89f6-06caea551b5c" />
 
 
