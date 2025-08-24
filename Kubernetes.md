@@ -188,7 +188,7 @@ Validamos que Eureka este funcionando:
 
 Ahora hacemos lo mismo con el servicio Accounts:
 
-<img width="673" height="600" alt="Accounts archivo 20" src="https://github.com/user-attachments/assets/8fe4c595-bc6a-4dc3-84c5-14e5534658a6" />
+<img width="673" height="500" alt="Accounts archivo 20" src="https://github.com/user-attachments/assets/8fe4c595-bc6a-4dc3-84c5-14e5534658a6" />
 
 <img width="1277" height="287" alt="despliegue Accounts 21" src="https://github.com/user-attachments/assets/beae9afe-2b01-4a90-bb70-d05602c7be31" />
 
@@ -198,7 +198,23 @@ Vemos que se comunica en Eureka:
 
 <img width="1918" height="600" alt="eureka con accounts 23" src="https://github.com/user-attachments/assets/e2e05b37-6460-4fec-aa1f-499c74ce607d" />
 
+Ahora configuramos los archivos de Cards y Loans y los desplegamos:
 
+<img width="722" height="500" alt="archivo loans 24" src="https://github.com/user-attachments/assets/db98f300-9d09-45b5-b198-6ea284337baf" />
+
+<img width="677" height="500" alt="archivo cards 25" src="https://github.com/user-attachments/assets/da809540-f209-40ce-ba70-4843fb81cf7d" />
+
+<img width="1252" height="327" alt="Despliegue cards y loans 27" src="https://github.com/user-attachments/assets/35f73d33-1b5f-4117-95a4-aa2f41a418b7" />
+
+Vemos los logs de Cards y Loans en UI de K8s:
+
+<img width="1918" height="600" alt="logs cards 27" src="https://github.com/user-attachments/assets/3f1e8c56-28ee-480e-86a6-6a62a3fcd248" />
+
+<img width="1918" height="600" alt="logs loan 28" src="https://github.com/user-attachments/assets/16671f95-6dfe-491e-bf9b-6a7f81cdd619" />
+
+Vemos que se vean reflejados en Eureka Server:
+
+<img width="1918" height="600" alt="eureka 29" src="https://github.com/user-attachments/assets/60556028-ca24-4ec8-bd06-0f69399fc605" />
 
 
 
