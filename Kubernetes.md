@@ -2,6 +2,8 @@
 - [Instalación Helm](#Instalación-Helm)
 - [Configuración UI de K8s](#Configuración-UI-de-K8s)
 - [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
+- [Self Healing Automático](#Self-Healing-Automático)
+- [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
 
 
 # Instalación y Configuración Kubernetes usando Docker Desktop
