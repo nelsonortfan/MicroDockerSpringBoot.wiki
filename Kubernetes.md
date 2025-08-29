@@ -3,7 +3,7 @@
 - [Configuración UI de K8s](#Configuración-UI-de-K8s)
 - [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
 - [Self Healing Automático](#Self-Healing-Automático)
-- [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
+- [Rollout y Rollback](#Rollout-y-Rollback)
 
 
 # Instalación y Configuración Kubernetes usando Docker Desktop
@@ -282,6 +282,35 @@ y con el comando para describir un Pod mediante su nombre, encontramos la config
 
 <img width="1918" height="700" alt="comando para ver descripcion de pod 45" src="https://github.com/user-attachments/assets/356b895a-a89d-4239-b7dc-c5f119f70d4b" />
 
+# Rollout y Rollback
 
+Por medio de comandos, le podemos decir que tambien queremos desplegar otra versión de la imagen de nuestro microservicio gatewayserver, como por ejemplo la S11. En caso de que no se encuentre la imagen, se vera error al traer de traerla cuando veamos los pods:
 
+<img width="1918" height="732" alt="error con imagen no existente" src="https://github.com/user-attachments/assets/2dd160e0-3e67-4857-b1dc-b3e91079b9fe" />
+
+Para ver los rollouts hechos ejecutamos el comando para ver las revisiones y podemos hacer el rollback mediante comando para devolvernos a la que necesitemos:
+
+<img width="1767" height="361" alt="rollout comando 47" src="https://github.com/user-attachments/assets/9232005e-77a6-47b3-9d13-41a9ec8fc1cc" />
+
+# Eliminar Services, Deployments y Pods
+
+Una vez terminado nuestros microservicios y no se necesiten más, podemos eliminar todo lo que hemos desplegado a Kubernetes para liberar recursos. Empezamos eliminando los servicios:
+
+<img width="1312" height="700" alt="eliminar servicio 48" src="https://github.com/user-attachments/assets/74a8c411-12e7-4603-9f7a-fe8a663ce56d" />
+
+Luego podemos eliminar un deployment como el de cards, donde se evidencia que al hacer esto se elimina directamente el Pod:
+
+<img width="1423" height="626" alt="eliminar deployment 49" src="https://github.com/user-attachments/assets/a0580a55-f511-4d33-81db-9df77706059d" />
+
+Procedemos a eliminar todos los deployments por comando:
+
+<img width="1320" height="465" alt="eliminar todos los deploys pods y replicaset 50" src="https://github.com/user-attachments/assets/9c019c04-d50c-4fc1-b1e7-3a008f5671b3" />
+
+Algo similar con los servicios:
+
+<img width="1297" height="666" alt="eliminar todos los servicios 51" src="https://github.com/user-attachments/assets/f3f37fe6-626a-4a32-b188-77726bac6891" />
+
+Se evidencia que el unico servicio no eliminado es el que trae Kubernetes por default.
+
+En conclusión, al eliminar un service el deployment y el pod siguen existiendo. Al eliminar un deployment se elimina tambien el Pod que ha creado para manejar el contenedor que tendra en su interior.
 
