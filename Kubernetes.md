@@ -254,4 +254,32 @@ Configuramos Keycloak y hacemos los tests desde Postman donde vemos que son sati
 
 <img width="1500" height="700" alt="Postman test 38 OK" src="https://github.com/user-attachments/assets/2d9520d8-c2b4-4bd5-89f6-06caea551b5c" />
 
+# Self Healing Automático
+
+En el archivo de despliegue del Microservicio Accounts, cambiamos el numero de replicas a 2:
+
+<img width="675" height="941" alt="accounts replicas 2 39" src="https://github.com/user-attachments/assets/c46479b0-ed1c-4f33-a687-ed86fb2330ef" />
+
+Aplicamos los cambios hacia Kubernetes y vemos que se crea automaticamente el otro Pod. Procedemos a eliminarlo y vemos que automaticamente se crea otro dada la configuracion:
+
+<img width="1586" height="700" alt="automatic self healing 40" src="https://github.com/user-attachments/assets/d2d621b8-9c81-47b7-a513-f27970a42129" />
+
+Si queremos ver los detalles, ejecutamos el comando para ver los eventos y lo organizamos por fecha:
+
+<img width="1918" height="700" alt="eventos self healing parte 1 41" src="https://github.com/user-attachments/assets/d3df8c6d-ad0b-4d11-8d0a-ce26b85a0540" />
+
+<img width="1918" height="700" alt="eventos self healing parte 2 42" src="https://github.com/user-attachments/assets/5e4d6a14-ae11-417d-84be-b5de90fd3aa7" />
+
+Tambien podemos configurar el numero de replicas por comando como se muestra a continuacion:
+
+<img width="1613" height="423" alt="dejando un replicaset a 1 por comando 43" src="https://github.com/user-attachments/assets/875248f4-af45-4980-910e-7125d8439144" />
+
+y con el comando para describir un Pod mediante su nombre, encontramos la configuracion del mismo:
+
+<img width="1918" height="700" alt="comando para ver descripcion de pod 44" src="https://github.com/user-attachments/assets/ba86d940-71c3-4497-9783-7d014b85315c" />
+
+<img width="1918" height="700" alt="comando para ver descripcion de pod 45" src="https://github.com/user-attachments/assets/356b895a-a89d-4239-b7dc-c5f119f70d4b" />
+
+
+
 
