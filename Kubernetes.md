@@ -4,7 +4,7 @@
 - [Despliegue de los Microservicios](#Despliegue-de-los-Microservicios)
 - [Self Healing Automático](#Self-Healing-Automático)
 - [Rollout y Rollback](#Rollout-y-Rollback)
-
+- [Eliminar Services Deployments y Pods](#Eliminar-Services-Deployments-y-Pods)
 
 # Instalación y Configuración Kubernetes usando Docker Desktop
 
@@ -292,7 +292,7 @@ Para ver los rollouts hechos ejecutamos el comando para ver las revisiones y pod
 
 <img width="1767" height="361" alt="rollout comando 47" src="https://github.com/user-attachments/assets/9232005e-77a6-47b3-9d13-41a9ec8fc1cc" />
 
-# Eliminar Services, Deployments y Pods
+# Eliminar Services Deployments y Pods
 
 Una vez terminado nuestros microservicios y no se necesiten más, podemos eliminar todo lo que hemos desplegado a Kubernetes para liberar recursos. Empezamos eliminando los servicios:
 
