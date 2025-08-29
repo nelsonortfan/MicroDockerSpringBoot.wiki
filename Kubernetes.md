@@ -266,7 +266,7 @@ Aplicamos los cambios hacia Kubernetes y vemos que se crea automaticamente el ot
 
 <img width="1586" height="700" alt="automatic self healing 40" src="https://github.com/user-attachments/assets/d2d621b8-9c81-47b7-a513-f27970a42129" />
 
-Si queremos ver los detalles, ejecutamos el comando para ver los eventos y lo organizamos por fecha:
+Si queremos ver los detalles, ejecutamos el **comando** `kubectl get events --sort-by=.metadata.creationTimestamp` para ver los eventos y lo organizamos por fecha:
 
 <img width="1918" height="700" alt="eventos self healing parte 1 41" src="https://github.com/user-attachments/assets/d3df8c6d-ad0b-4d11-8d0a-ce26b85a0540" />
 
@@ -274,9 +274,13 @@ Si queremos ver los detalles, ejecutamos el comando para ver los eventos y lo or
 
 Tambien podemos configurar el numero de replicas por comando como se muestra a continuacion:
 
+`kubectl scale deployment accounts-deployment --replicas=1`
+
 <img width="1613" height="423" alt="dejando un replicaset a 1 por comando 43" src="https://github.com/user-attachments/assets/875248f4-af45-4980-910e-7125d8439144" />
 
 y con el comando para describir un Pod mediante su nombre, encontramos la configuracion del mismo:
+
+`kubectl describe pod nombre_pod`
 
 <img width="1918" height="700" alt="comando para ver descripcion de pod 44" src="https://github.com/user-attachments/assets/ba86d940-71c3-4497-9783-7d014b85315c" />
 
@@ -288,7 +292,13 @@ Por medio de comandos, le podemos decir que tambien queremos desplegar otra vers
 
 <img width="1918" height="732" alt="error con imagen no existente" src="https://github.com/user-attachments/assets/2dd160e0-3e67-4857-b1dc-b3e91079b9fe" />
 
-Para ver los rollouts hechos ejecutamos el comando para ver las revisiones y podemos hacer el rollback mediante comando para devolvernos a la que necesitemos:
+Para ver los rollouts hechos ejecutamos el **comando** para ver las revisiones y podemos hacer el rollback mediante comando para devolvernos a la que necesitemos:
+
+`kubectl set image deployment gatewayserver-deployment gatewayserver=nelork/gatewayserver:s11 --record`
+
+`kubectl rollout history deployment gatewayserver-deployment`
+
+`kubectl rollout undo deployment gatewayserver-deployment --to-revision=1`
 
 <img width="1767" height="361" alt="rollout comando 47" src="https://github.com/user-attachments/assets/9232005e-77a6-47b3-9d13-41a9ec8fc1cc" />
 
@@ -302,11 +312,11 @@ Luego podemos eliminar un deployment como el de cards, donde se evidencia que al
 
 <img width="1423" height="626" alt="eliminar deployment 49" src="https://github.com/user-attachments/assets/a0580a55-f511-4d33-81db-9df77706059d" />
 
-Procedemos a eliminar todos los deployments por comando:
+Procedemos a eliminar todos los deployments por **comando**: `kubectl delete deployment --all`
 
 <img width="1320" height="465" alt="eliminar todos los deploys pods y replicaset 50" src="https://github.com/user-attachments/assets/9c019c04-d50c-4fc1-b1e7-3a008f5671b3" />
 
-Algo similar con los servicios:
+Algo similar con los servicios por **comando** `kubectl delete services --all`:
 
 <img width="1297" height="666" alt="eliminar todos los servicios 51" src="https://github.com/user-attachments/assets/f3f37fe6-626a-4a32-b188-77726bac6891" />
 
