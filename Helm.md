@@ -30,6 +30,28 @@ Sobre el paquete damos click en Install para ver las instrucciones:
 
 <img width="1918" height="600" alt="Helm search 7" src="https://github.com/user-attachments/assets/857df5ed-42ee-4bb8-90f4-b2175f196651" />
 
-<img width="1018" height="820" alt="Helm search 8" src="https://github.com/user-attachments/assets/48eeb9e5-d6de-48e3-a556-987ca04cd089" />
+<img width="700" height="500" alt="Helm search 8" src="https://github.com/user-attachments/assets/48eeb9e5-d6de-48e3-a556-987ca04cd089" />
 
+Antes de ello, iniciamos la consola UI de K8s:
 
+<img width="1296" height="278" alt="Helm search 9" src="https://github.com/user-attachments/assets/963c35a1-e55a-479a-a495-6597334410b0" />
+
+Al intentar acceder por la url vemos que no funciona, miramos los Pods de la UI y el log del pod que esta fallando:
+
+<img width="1918" height="600" alt="error log pod 11" src="https://github.com/user-attachments/assets/d1143dc2-4b8e-4cd6-9968-5d34fadc654d" />
+
+Miramos este pod especificamente y lo eliminamos para que se cree uno nuevo y se arregle el problema:
+
+<img width="1255" height="373" alt="eliminar pod k8s 12" src="https://github.com/user-attachments/assets/42ce82ee-c3cf-4df4-ab2b-8b11694dabc7" />
+
+Validamos que ahora si esten todos los pods de la UI de K8s funcionando:
+
+<img width="1192" height="323" alt="verificacion UI K8s Pods 13" src="https://github.com/user-attachments/assets/fce6711a-b03f-4e5d-b582-33771c0dc349" />
+
+Ingresamos a la url en el navegador y con el token que tenemos creado con anterioridad en la configuración de Kubernetes:
+
+<img width="1918" height="600" alt="ingreso UI k8s 14" src="https://github.com/user-attachments/assets/6f1cf6d4-1dd1-4777-a9f1-be9fbb719345" />
+
+Por el momento veremos que no tenemos ningún Deployment lo cual es lo que esperabamos:
+
+<img width="1918" height="600" alt="verificacion inicial deployment UI 15" src="https://github.com/user-attachments/assets/06e8a751-d1c4-4465-8065-9fbef9e5da32" />
