@@ -88,5 +88,19 @@ Si miramos ahora en la UI de K8s, veremos el deployment, el replicaset, service,
 
 <img width="1918" height="600" alt="secrets UI K8s wordpress 26" src="https://github.com/user-attachments/assets/9b0b9056-8a70-4561-a1da-ad3f720561a0" />
 
+Ahora procedemos a ejecutar el comando `helm env` el cual nos devolverá variables de ambiente de las cuales nos interesa **HELM_CACHE_HOME** ya que contiene la ubicación donde esta el paquete de WordPress:
 
+<img width="1087" height="600" alt="Helm env 27" src="https://github.com/user-attachments/assets/e1add28e-fb9f-4269-90af-6e106258d1d3" />
+
+Vamos a la ruta y copiamos el archivo comprimido que tiene el nombre de** WordPress**:
+
+<img width="1423" height="465" alt="folder wordpress zip 28" src="https://github.com/user-attachments/assets/c4be6a7b-6a48-47d8-a41d-cd77389cb063" />
+
+Lo copiamos en otro lugar y lo descomprimimos para ver la estructura del paquete:
+
+<img width="1413" height="542" alt="estructura wordpress descomprimido 29" src="https://github.com/user-attachments/assets/2d02839b-225a-4cc2-b1a9-65c0a089750f" />
+
+El primer archivo que vemos es Chart.yml que contiene la metainfo sobre el Helm Chart:
+
+<img width="1172" height="1017" alt="chart archivo 30" src="https://github.com/user-attachments/assets/eafecdb3-b778-4d24-9036-ad86c683c51f" />
 
