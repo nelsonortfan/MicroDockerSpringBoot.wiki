@@ -100,7 +100,44 @@ Lo copiamos en otro lugar y lo descomprimimos para ver la estructura del paquete
 
 <img width="1413" height="542" alt="estructura wordpress descomprimido 29" src="https://github.com/user-attachments/assets/2d02839b-225a-4cc2-b1a9-65c0a089750f" />
 
-El primer archivo que vemos es Chart.yml que contiene la metainfo sobre el Helm Chart:
+El primer archivo que vemos es **Chart.yaml** que contiene la metainfo sobre el Helm Chart:
 
 <img width="1172" height="1017" alt="chart archivo 30" src="https://github.com/user-attachments/assets/eafecdb3-b778-4d24-9036-ad86c683c51f" />
 
+El siguiente archivo a revisar es **values.yaml** que contiene los valores dinámicos que se pasan al Chart:
+
+<img width="1212" height="1018" alt="values archivo 31" src="https://github.com/user-attachments/assets/c1af4d64-b6d3-4106-82c1-03a215f64fff" />
+
+A continuación ingresamos al folder **charts** y vemos los otros charts del cual el chart principal depende:
+
+<img width="1413" height="368" alt="folder chart 32" src="https://github.com/user-attachments/assets/71b6ecf8-70c9-4996-9029-78a49b211417" />
+
+Por ejemplo, vemos que esta el chart de **MariaDB**. Si ingresamos a ese Chart veremos su configuración y estructura:
+
+<img width="1402" height="541" alt="folder mariaDB  ejemplo 33" src="https://github.com/user-attachments/assets/a2d3850e-6107-4f43-9f6f-e1a86cb78ff3" />
+
+Volviendo al Chart de WordPress, vamos al folder templates donde estan los archivos manifest en formato .yml donde se tienen las plantillas de configuración:
+
+<img width="1401" height="600" alt="folder **templates** de wordpress 34" src="https://github.com/user-attachments/assets/46398710-b77e-4790-a238-1ac4c6c9c58d" />
+
+por ejemplo, tenemos el archivo deployment y secrets:
+
+<img width="1483" height="1015" alt="deployment de templates 35" src="https://github.com/user-attachments/assets/d2b70c06-4d8b-43eb-a9f9-61b691adcb5b" />
+
+<img width="1813" height="732" alt="secrets de templates 36" src="https://github.com/user-attachments/assets/f86123c4-1a65-40e5-a580-ffe3d33841c7" />
+
+# Desinstalación Paquetes Helm
+
+Si queremos desinstalar un paquete Helm de nuestro K8s, tenemos que buscar su nombre con el comando `helm ls` y luego con el comando `helm uninstall **nombre_paquete**` lo desinstalamos:
+
+<img width="1703" height="260" alt="desinstalacion wordpress 37" src="https://github.com/user-attachments/assets/9cec6bea-a962-4a86-ae4a-ba144a900ac2" />
+
+Veremos que en Docker Desktop solo se tienen las imagenes:
+
+<img width="1918" height="600" alt="imagenes wordpress 38" src="https://github.com/user-attachments/assets/1357bc56-fd17-4217-885b-9bc4092c3618" />
+
+Pero ya no estaran los contenedores:
+
+<img width="1918" height="600" alt="contenedores sin wordpress 39" src="https://github.com/user-attachments/assets/0c9b2493-5eb7-450f-a463-e41fc89f8681" />
+
+Detenemos la consola UI por la consola de comandos y con esto terminamos esta configuración.
