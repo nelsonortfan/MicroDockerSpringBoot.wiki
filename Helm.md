@@ -55,3 +55,38 @@ Ingresamos a la url en el navegador y con el token que tenemos creado con anteri
 Por el momento veremos que no tenemos ningún Deployment lo cual es lo que esperabamos:
 
 <img width="1918" height="600" alt="verificacion inicial deployment UI 15" src="https://github.com/user-attachments/assets/06e8a751-d1c4-4465-8065-9fbef9e5da32" />
+
+Ejecutamos los pasos de la instalación de WordPress que vimos con anterioridad:
+
+<img width="1918" height="600" alt="instalacion wordpress en k8s 16" src="https://github.com/user-attachments/assets/a73ba13c-2226-42e7-82a5-fa82b3bbbb78" />
+
+Dado que se deben ejecutar algunos comandos que son Unix, abrimos Gitbash y ejecutamos los comandos mostrados para ver las urls de acceso a WordPress y también los pods que se están ejecutando:
+
+<img width="1395" height="392" alt="verificacion urls de wordpress 17" src="https://github.com/user-attachments/assets/bc6f9513-597a-4535-978d-34d04c8b0e02" />
+
+También hacemos lo mismo para ver el usuario y password para conectarnos como administradores:
+
+<img width="1167" height="245" alt="usuario y password wordpress 18" src="https://github.com/user-attachments/assets/56516cbb-f685-492c-b260-b917da478a89" />
+
+Ingresamos con estas credenciales en la url de administración:
+
+<img width="1910" height="600" alt="url admin ingreso 19" src="https://github.com/user-attachments/assets/d6e2cd47-fb10-43ec-987d-1762bd7e6ef0" />
+
+<img width="1918" height="600" alt="Consola admin wordpress 20" src="https://github.com/user-attachments/assets/8cb741c1-c0d6-4567-9e12-73a7d4a03e22" />
+
+Si miramos ahora en la UI de K8s, veremos el deployment, el replicaset, service, pods, configmaps y secrets de WordPress:
+
+<img width="1918" height="600" alt="deployment wordpress UI k8s 21" src="https://github.com/user-attachments/assets/4789d819-f6c1-4533-a899-60f95a16504d" />
+
+<img width="1916" height="600" alt="pods K8s UI wordpress 22" src="https://github.com/user-attachments/assets/40e33cd7-4023-4409-b5af-a369f9242dd5" />
+
+<img width="1918" height="600" alt="replicaset k8s UI wordpress 23" src="https://github.com/user-attachments/assets/485b1dde-b02c-489b-b227-03208c313129" />
+
+<img width="1918" height="600" alt="service UI K8s wordpress 24" src="https://github.com/user-attachments/assets/22150f6c-f078-4463-ae0a-4bfc2a34bc50" />
+
+<img width="1918" height="600" alt="configmap UI K8s wordpress 25" src="https://github.com/user-attachments/assets/967b2c82-9c6f-4b32-b218-8e0addea33a7" />
+
+<img width="1918" height="600" alt="secrets UI K8s wordpress 26" src="https://github.com/user-attachments/assets/9b0b9056-8a70-4561-a1da-ad3f720561a0" />
+
+
+
